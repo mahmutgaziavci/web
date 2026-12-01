@@ -4,10 +4,12 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Mahmut Gazi Avcı</title>
-  <meta name="description" content="Mahmut Gazi Avcı — Sanatçılar, menajerler, liderler ve kişisel markalar için üst düzey, hızlı ve GitHub anahtar teslim özel web tasarımı."/>
+  <meta name="description" content="Mahmut Gazi Avcı — Sanatçılar, menajerler, yöneticiler ve markalar için kişiye özel üst düzey web tasarımı ve anahtar teslim dijital kimlik."/>
+  <meta name="robots" content="index, follow, max-image-preview:large"/>
+  <meta name="theme-color" content="#080808"/>
   <meta property="og:site_name" content="Mahmut Gazi Avcı"/>
   <meta property="og:title" content="Mahmut Gazi Avcı"/>
-  <meta property="og:description" content="Sanatçılar, menajerler ve kişisel markalar için özgün dijital kimlik ve GitHub anahtar teslim web sitesi tasarımı."/>
+  <meta property="og:description" content="Sanatçılar, menajerler ve kişisel markalar için kişiye özel üst düzey web deneyimi."/>
   <meta property="og:url" content="https://mahmutgaziavci.com"/>
   <meta property="og:type" content="website"/>
   <meta property="og:image" content="https://mahmutgaziavci.comportre.jpg"/>
@@ -32,8 +34,7 @@
         "url": "https://mahmutgaziavci.com",
         "image": "https://mahmutgaziavci.comportre.jpg",
         "sameAs": [
-          "https://instagram.com",
-          "https://github.com"
+          "https://instagram.com"
         ]
       }
     ]
@@ -42,19 +43,19 @@
 
   <link rel="preconnect" href="https://googleapis.com"/>
   <link rel="preconnect" href="https://gstatic.com" crossorigin/>
-  <link href="https://googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
   <style>
     :root {
-      --bg: #F8F7F4;
-      --surface: #FFFFFF;
-      --surface-alt: #F1EFEA;
-      --text: #111111;
-      --text-muted: #585652;
-      --accent: #8C6D46;
-      --border: #E4E1DA;
-      --border-strong: #C9C4B9;
+      --bg: #080808;
+      --surface: #111111;
+      --surface-alt: #181818;
+      --text: #F5F5F3;
+      --text-muted: #9E9D99;
+      --accent: #D4AF37;
+      --border: rgba(255, 255, 255, 0.1);
+      --border-strong: rgba(255, 255, 255, 0.24);
       --radius: 16px;
-      --serif: 'Instrument Serif', Georgia, serif;
+      --serif: 'Cormorant Garamond', Georgia, serif;
       --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
@@ -66,137 +67,152 @@
       font-family: var(--sans);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
     a { color: inherit; text-decoration: none; }
     img { max-width: 100%; display: block; }
     .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 28px; }
 
-    /* Üst Gezinme */
+    /* Üst Gezinme & Portre Logo */
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(248, 247, 244, 0.92);
-      backdrop-filter: blur(14px);
+      background: rgba(8, 8, 8, 0.88);
+      backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
     }
-    .nav-wrap { display: flex; align-items: center; justify-content: space-between; height: 78px; }
-    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: -0.02em; font-size: 1.05rem; }
-    .brand-mark {
-      width: 34px; height: 34px; border-radius: 8px;
-      background: var(--text); color: var(--bg);
-      display: grid; place-items: center;
-      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;
+    .nav-wrap { display: flex; align-items: center; justify-content: space-between; height: 80px; }
+    .brand { display: flex; align-items: center; gap: 14px; font-weight: 600; letter-spacing: -0.01em; font-size: 1.05rem; }
+    .brand-avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      object-fit: cover; border: 1.5px solid var(--border-strong);
+      background: #1A1A1A;
     }
-    .nav-links { display: flex; align-items: center; gap: 26px; font-size: 0.9rem; color: var(--text-muted); font-weight: 500; }
+    .nav-links { display: flex; align-items: center; gap: 26px; font-size: 0.88rem; color: var(--text-muted); font-weight: 500; }
     .nav-links a:hover { color: var(--text); }
     .nav-actions { display: flex; align-items: center; gap: 12px; }
     .lang-btn {
-      background: var(--surface); border: 1px solid var(--border-strong); color: var(--text);
-      padding: 8px 14px; border-radius: 99px; font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: 0.2s;
+      background: transparent; border: 1px solid var(--border-strong); color: var(--text);
+      padding: 8px 14px; border-radius: 99px; font-size: 0.78rem; font-weight: 600; cursor: pointer; transition: 0.2s;
     }
-    .lang-btn:hover { background: var(--text); color: var(--surface); }
+    .lang-btn:hover { background: var(--text); color: var(--bg); }
     .btn-primary {
-      background: var(--text); color: var(--surface); padding: 12px 24px; border-radius: 99px;
+      background: var(--text); color: var(--bg); padding: 12px 24px; border-radius: 99px;
       font-size: 0.88rem; font-weight: 600; display: inline-flex; align-items: center; gap: 8px;
       transition: 0.2s; border: 1px solid var(--text); cursor: pointer;
     }
-    .btn-primary:hover { background: #2A2927; transform: translateY(-1px); }
+    .btn-primary:hover { background: #E2E2DF; transform: translateY(-1px); }
     .btn-outline {
       background: transparent; color: var(--text); padding: 12px 24px; border-radius: 99px;
       font-size: 0.88rem; font-weight: 600; border: 1px solid var(--border-strong);
       display: inline-flex; align-items: center; gap: 8px; transition: 0.2s; cursor: pointer;
     }
-    .btn-outline:hover { border-color: var(--text); background: var(--surface); }
+    .btn-outline:hover { border-color: var(--text); background: rgba(255, 255, 255, 0.05); }
+    /* Sonsuz Kayan Yazı Şeridi */
+    .marquee-wrap {
+      width: 100%; overflow: hidden; background: var(--surface);
+      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      padding: 16px 0; display: flex;
+    }
+    .marquee-track { display: flex; white-space: nowrap; animation: scrollMarquee 28s linear infinite; }
+    .marquee-track span {
+      font-family: var(--serif); font-size: 1.35rem; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--text-muted); padding: 0 28px;
+    }
+    .marquee-track span b { color: var(--text); font-weight: 500; }
+    @keyframes scrollMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
 
     /* Hero Alanı */
-    .hero { padding: 84px 0 96px; border-bottom: 1px solid var(--border); }
-    .hero-grid { display: grid; grid-template-columns: 1.3fr 0.9fr; gap: 64px; align-items: center; }
+    .hero { padding: 80px 0 92px; }
+    .hero-grid { display: grid; grid-template-columns: 1.3fr 0.9fr; gap: 60px; align-items: center; }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 10px;
-      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+      font-size: 0.76rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
       color: var(--accent); margin-bottom: 20px;
     }
     .eyebrow::before { content: ""; width: 24px; height: 1px; background: var(--accent); }
     h1 {
-      font-family: var(--serif); font-size: clamp(2.9rem, 5.2vw, 4.6rem);
-      font-weight: 400; line-height: 1.04; letter-spacing: -0.02em; margin-bottom: 24px;
+      font-family: var(--serif); font-size: clamp(3rem, 5.4vw, 4.8rem);
+      font-weight: 400; line-height: 1.03; letter-spacing: -0.02em; margin-bottom: 24px;
     }
-    .hero-desc { font-size: 1.1rem; color: var(--text-muted); max-width: 570px; margin-bottom: 36px; }
-    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 40px; }
+    .hero-desc { font-size: 1.08rem; color: var(--text-muted); max-width: 560px; margin-bottom: 36px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 38px; }
     .hero-tags { display: flex; flex-wrap: wrap; gap: 10px; }
     .tag {
-      font-size: 0.78rem; font-weight: 500; color: var(--text-muted);
+      font-size: 0.76rem; font-weight: 500; color: var(--text-muted);
       background: var(--surface); border: 1px solid var(--border); padding: 6px 14px; border-radius: 99px;
     }
     .founder-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 22px;
-      padding: 18px; box-shadow: 0 24px 48px rgba(17, 17, 17, 0.05);
+      padding: 16px; box-shadow: 0 30px 60px rgba(0, 0, 0, 0.65);
     }
     .founder-photo {
       width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 15px;
-      background: #1A1A1A; margin-bottom: 16px;
+      background: #141414; margin-bottom: 16px; filter: contrast(1.04);
     }
     .founder-meta { display: flex; justify-content: space-between; align-items: center; padding: 4px 6px; }
-    .founder-meta strong { display: block; font-size: 1rem; }
-    .founder-meta span { font-size: 0.82rem; color: var(--text-muted); }
+    .founder-meta strong { display: block; font-size: 1rem; color: var(--text); }
+    .founder-meta span { font-size: 0.8rem; color: var(--text-muted); }
     .status-pill {
-      display: inline-flex; align-items: center; gap: 6px; font-size: 0.75rem; font-weight: 600;
-      background: #EEF6F0; color: #1E6B38; padding: 5px 11px; border-radius: 99px;
+      display: inline-flex; align-items: center; gap: 6px; font-size: 0.74rem; font-weight: 600;
+      background: rgba(36, 138, 71, 0.16); color: #6EE798; padding: 5px 11px; border-radius: 99px;
+      border: 1px solid rgba(110, 231, 152, 0.25);
     }
-    .status-dot { width: 7px; height: 7px; border-radius: 50%; background: #248A47; }
-    /* Ortak Bölüm & Başlık Yapısı */
+    .status-dot { width: 7px; height: 7px; border-radius: 50%; background: #4ADE80; }
+
+    /* Ortak Bölüm Başlıkları */
     section { padding: 92px 0; border-bottom: 1px solid var(--border); }
     .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 52px; flex-wrap: wrap; }
-    .sec-num { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; display: block; }
-    h2 { font-family: var(--serif); font-size: clamp(2.2rem, 4vw, 3.25rem); font-weight: 400; line-height: 1.1; letter-spacing: -0.015em; }
+    .sec-num { font-size: 0.76rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; display: block; }
+    h2 { font-family: var(--serif); font-size: clamp(2.3rem, 4.2vw, 3.4rem); font-weight: 400; line-height: 1.08; letter-spacing: -0.015em; }
     .sec-sub { max-width: 440px; color: var(--text-muted); font-size: 0.96rem; }
-
     /* Hakkımda */
     .about-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items: start; }
     .about-text p { font-size: 1.04rem; color: var(--text-muted); margin-bottom: 20px; }
     .metrics-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .metric-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
-    .metric-box strong { font-family: var(--serif); font-size: 2.2rem; font-weight: 400; display: block; line-height: 1.1; margin-bottom: 8px; color: var(--text); }
-    .metric-box span { font-size: 0.85rem; color: var(--text-muted); }
+    .metric-box strong { font-family: var(--serif); font-size: 2.3rem; font-weight: 400; display: block; line-height: 1.1; margin-bottom: 8px; color: var(--text); }
+    .metric-box span { font-size: 0.84rem; color: var(--text-muted); }
 
     /* Hizmetler & Süreç Kartları */
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
     .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; transition: 0.25s; }
-    .card:hover { border-color: var(--border-strong); transform: translateY(-3px); }
-    .card-idx { font-size: 0.78rem; font-weight: 700; color: var(--accent); margin-bottom: 14px; display: block; }
-    .card h3 { font-size: 1.18rem; font-weight: 600; margin-bottom: 10px; letter-spacing: -0.01em; }
+    .card:hover { border-color: var(--border-strong); transform: translateY(-3px); background: var(--surface-alt); }
+    .card-idx { font-size: 0.76rem; font-weight: 700; color: var(--accent); margin-bottom: 14px; display: block; }
+    .card h3 { font-size: 1.16rem; font-weight: 600; margin-bottom: 10px; letter-spacing: -0.01em; }
     .card p { font-size: 0.92rem; color: var(--text-muted); }
 
     /* Projeler */
-    .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
-    .project-card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 36px; display: flex; flex-direction: column; justify-content: space-between; }
-    .project-cat { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; display: block; }
-    .project-card h3 { font-family: var(--serif); font-size: 2.1rem; font-weight: 400; margin-bottom: 14px; }
-    .project-card p { color: var(--text-muted); font-size: 0.94rem; margin-bottom: 24px; }
-    .project-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 18px; border-top: 1px solid var(--border); font-size: 0.84rem; color: var(--text-muted); gap: 12px; flex-wrap: wrap; }
+    .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .project-card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 34px; display: flex; flex-direction: column; justify-content: space-between; transition: 0.25s; }
+    .project-card:hover { border-color: var(--border-strong); }
+    .project-cat { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; display: block; }
+    .project-card h3 { font-family: var(--serif); font-size: 1.95rem; font-weight: 400; margin-bottom: 14px; line-height: 1.15; }
+    .project-card p { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 24px; }
+    .project-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 18px; border-top: 1px solid var(--border); font-size: 0.82rem; color: var(--text-muted); gap: 12px; flex-wrap: wrap; }
 
     /* Paketler */
     .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .price-card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 32px 26px; display: flex; flex-direction: column; justify-content: space-between; position: relative; }
-    .price-card.featured { border: 1.5px solid var(--text); box-shadow: 0 20px 44px rgba(17, 17, 17, 0.06); }
-    .badge-pop { position: absolute; top: -12px; right: 22px; background: var(--text); color: var(--surface); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 12px; border-radius: 99px; }
-    .price-val { font-family: var(--serif); font-size: 2.4rem; line-height: 1.1; margin: 14px 0 4px; }
+    .price-card.featured { border: 1.5px solid var(--text); background: var(--surface-alt); }
+    .badge-pop { position: absolute; top: -12px; right: 22px; background: var(--text); color: var(--bg); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 12px; border-radius: 99px; }
+    .price-val { font-family: var(--serif); font-size: 2.5rem; line-height: 1.1; margin: 14px 0 4px; color: var(--text); }
     .price-sub { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 20px; display: block; }
     .price-list { list-style: none; margin-bottom: 28px; border-top: 1px solid var(--border); padding-top: 18px; }
     .price-list li { font-size: 0.88rem; color: var(--text-muted); padding: 6px 0; display: flex; align-items: flex-start; gap: 8px; }
     .price-list li::before { content: "✓"; color: var(--accent); font-weight: 700; }
-    .pricing-note { margin-top: 28px; padding: 20px 24px; background: var(--surface-alt); border-radius: var(--radius); font-size: 0.85rem; color: var(--text-muted); }
-
-    /* GitHub Teslimat */
+    .pricing-note { margin-top: 28px; padding: 20px 24px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); font-size: 0.85rem; color: var(--text-muted); }
+    /* Anahtar Teslim & SSS */
     .handover-box { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 44px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
     .handover-items { display: flex; flex-direction: column; gap: 14px; }
     .h-item { background: var(--bg); border: 1px solid var(--border); padding: 16px 20px; border-radius: 12px; }
-    .h-item strong { display: block; font-size: 0.94rem; margin-bottom: 3px; }
+    .h-item strong { display: block; font-size: 0.94rem; margin-bottom: 3px; color: var(--text); }
     .h-item span { font-size: 0.84rem; color: var(--text-muted); }
-
-    /* SSS */
     .faq-list { max-width: 840px; }
     details { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 12px; padding: 20px 24px; }
     summary { font-weight: 600; font-size: 1rem; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
@@ -209,14 +225,14 @@
     .contact-grid { display: grid; grid-template-columns: 0.95fr 1.35fr; gap: 48px; align-items: start; }
     .contact-notes { display: flex; flex-direction: column; gap: 14px; margin-top: 28px; }
     .note-card { background: var(--surface); border: 1px solid var(--border); padding: 18px 20px; border-radius: var(--radius); }
-    .note-card small { display: block; font-size: 0.74rem; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px; }
+    .note-card small { display: block; font-size: 0.72rem; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 4px; }
     .note-card p { font-size: 0.88rem; color: var(--text-muted); }
-    .brief-form { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 38px; box-shadow: 0 20px 44px rgba(17, 17, 17, 0.04); }
+    .brief-form { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 38px; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .form-group { margin-bottom: 16px; }
     label { display: block; font-size: 0.82rem; font-weight: 600; margin-bottom: 6px; color: var(--text); }
     input, select, textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 0.92rem; outline: none; }
-    input:focus, select:focus, textarea:focus { border-color: var(--text); background: var(--surface); }
+    input:focus, select:focus, textarea:focus { border-color: var(--text); background: var(--surface-alt); }
     .form-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
     .form-hint { font-size: 0.78rem; color: var(--text-muted); margin-top: 12px; }
 
@@ -226,14 +242,14 @@
     .social-links a:hover { color: var(--accent); }
     .legal-links { display: flex; gap: 20px; flex-wrap: wrap; }
     .legal-links button { background: none; border: none; color: var(--text-muted); font-size: 0.84rem; cursor: pointer; text-decoration: underline; }
-    dialog { margin: auto; max-width: 600px; width: 92%; border: 1px solid var(--border); border-radius: 18px; padding: 32px; background: var(--surface); color: var(--text); box-shadow: 0 24px 60px rgba(0,0,0,0.15); }
-    dialog::backdrop { background: rgba(17, 17, 17, 0.45); backdrop-filter: blur(4px); }
+    dialog { margin: auto; max-width: 600px; width: 92%; border: 1px solid var(--border-strong); border-radius: 18px; padding: 32px; background: var(--surface); color: var(--text); }
+    dialog::backdrop { background: rgba(0, 0, 0, 0.75); backdrop-filter: blur(6px); }
     .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
-    .modal-close { background: var(--surface-alt); border: none; width: 32px; height: 32px; border-radius: 50%; cursor: pointer; font-size: 1.1rem; }
+    .modal-close { background: var(--surface-alt); color: var(--text); border: 1px solid var(--border); width: 32px; height: 32px; border-radius: 50%; cursor: pointer; font-size: 1.1rem; }
 
     @media (max-width: 1024px) {
       .hero-grid, .about-grid, .contact-grid, .handover-box { grid-template-columns: 1fr; }
-      .pricing-grid, .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .pricing-grid, .projects-grid, .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 680px) {
       .nav-links { display: none; }
@@ -246,7 +262,7 @@
   <header>
     <div class="container nav-wrap">
       <a class="brand" href="#">
-        <span class="brand-mark">MGA</span>
+        <img alt="Mahmut Gazi Avcı Logo" class="brand-avatar" src="portre.jpg"/>
         <span>Mahmut Gazi Avcı</span>
       </a>
       <nav class="nav-links">
@@ -263,13 +279,12 @@
       </div>
     </div>
   </header>
-
   <div class="hero">
     <div class="container hero-grid">
       <div>
         <span class="eyebrow" data-en="BESPOKE WEB DESIGN & PERSONAL BRANDING" data-tr="ÖZEL WEB TASARIMI & DİJİTAL KİMLİK">ÖZEL WEB TASARIMI & DİJİTAL KİMLİK</span>
         <h1 data-en="Bespoke web presence crafted for artists, leaders & brands." data-tr="Sanatçılar, liderler ve markalar için kişiye özel üst düzey web deneyimi.">Sanatçılar, liderler ve markalar için kişiye özel üst düzey web deneyimi.</h1>
-        <p class="hero-desc" data-en="I personally design and engineer fast, aesthetic, and mobile-first websites. Built cleanly on GitHub infrastructure and delivered to you with full ownership and zero recurring agency dependency." data-tr="Şahsınıza veya markanıza özel; prestijli, hızlı ve mobil öncelikli web sitelerini bizzat tasarlayıp kodluyorum. Projenizi GitHub altyapısıyla kuruyor, tüm erişim bilgileriyle birlikte anahtar teslim size devrediyorum.">Şahsınıza veya markanıza özel; prestijli, hızlı ve mobil öncelikli web sitelerini bizzat tasarlayıp kodluyorum. Projenizi GitHub altyapısıyla kuruyor, tüm erişim bilgileriyle birlikte anahtar teslim size devrediyorum.</p>
+        <p class="hero-desc" data-en="I personally design and engineer fast, aesthetic, and mobile-first websites. Built cleanly and delivered to you with full ownership and zero recurring agency dependency." data-tr="Şahsınıza veya markanıza özel; prestijli, hızlı ve mobil öncelikli web sitelerini bizzat tasarlayıp kodluyorum. Projenizi eksiksiz kuruyor, tüm erişim bilgileriyle birlikte anahtar teslim size devrediyorum.">Şahsınıza veya markanıza özel; prestijli, hızlı ve mobil öncelikli web sitelerini bizzat tasarlayıp kodluyorum. Projenizi eksiksiz kuruyor, tüm erişim bilgileriyle birlikte anahtar teslim size devrediyorum.</p>
         <div class="hero-cta">
           <a class="btn-primary" data-en="Start Your Website →" data-tr="Kendi Sitenizi Kurun →" href="#iletisim">Kendi Sitenizi Kurun →</a>
           <a class="btn-outline" data-en="View Selected Works" data-tr="Seçili Projeleri İncele" href="#projeler">Seçili Projeleri İncele</a>
@@ -277,11 +292,10 @@
         <div class="hero-tags">
           <span class="tag" data-en="Artist & Management Sites" data-tr="Sanatçı & Menajerlik Siteleri">Sanatçı & Menajerlik Siteleri</span>
           <span class="tag" data-en="Personal Portfolios" data-tr="Kişisel Marka & Portfolyo">Kişisel Marka & Portfolyo</span>
-          <span class="tag" data-en="GitHub Turnkey Delivery" data-tr="GitHub Anahtar Teslim">GitHub Anahtar Teslim</span>
+          <span class="tag" data-en="Turnkey Delivery" data-tr="Anahtar Teslim Kurulum">Anahtar Teslim Kurulum</span>
           <span class="tag" data-en="Ultra-Fast Performance" data-tr="Yüksek Hız & SEO">Yüksek Hız & SEO</span>
         </div>
       </div>
-
       <div class="founder-card">
         <img alt="Mahmut Gazi Avcı Portre" class="founder-photo" src="portre.jpg"/>
         <div class="founder-meta">
@@ -294,6 +308,30 @@
       </div>
     </div>
   </div>
+  <div aria-hidden="true" class="marquee-wrap">
+    <div class="marquee-track">
+      <span><b>SANATÇI &amp; MÜZİSYEN</b></span>
+      <span>•</span>
+      <span><b>MENAJERLİK &amp; YAPIM</b></span>
+      <span>•</span>
+      <span><b>KİŞİSEL MARKA &amp; YÖNETİCİ</b></span>
+      <span>•</span>
+      <span><b>FİRMA &amp; HİZMET MARKASI</b></span>
+      <span>•</span>
+      <span><b>ÖZEL WEB TASARIMI</b></span>
+      <span>•</span>
+      <span><b>SANATÇI &amp; MÜZİSYEN</b></span>
+      <span>•</span>
+      <span><b>MENAJERLİK &amp; YAPIM</b></span>
+      <span>•</span>
+      <span><b>KİŞİSEL MARKA &amp; YÖNETİCİ</b></span>
+      <span>•</span>
+      <span><b>FİRMA &amp; HİZMET MARKASI</b></span>
+      <span>•</span>
+      <span><b>ÖZEL WEB TASARIMI</b></span>
+      <span>•</span>
+    </div>
+  </div>
   <section id="hakkimda">
     <div class="container">
       <div class="sec-head">
@@ -303,24 +341,21 @@
         </div>
         <p class="sec-sub" data-en="Every line of code and every visual detail is crafted personally by Mahmut Gazi Avcı." data-tr="Projenizin ilk çizgisinden yayına alındığı ana kadar tüm tasarım ve kodlama süreci bizzat tarafımdan yürütülür.">Projenizin ilk çizgisinden yayına alındığı ana kadar tüm tasarım ve kodlama süreci bizzat tarafımdan yürütülür.</p>
       </div>
-
       <div class="about-grid">
         <div class="about-text">
-          <p data-en="Whether you are a recording artist, a talent manager, an executive, or an independent brand; your website is your most prestigious digital signature. Generic templates fail to reflect real authority." data-tr="İster sahnede olan bir sanatçı, ister sanatçılarını temsil eden bir menajer, isterseniz kendi alanında öne çıkan bir profesyonel olun; web siteniz dijitaldeki en prestijli imzanızdır. Sıradan hazır şablonlar gerçek duruşunuzu yansıtmaz.">İster sahnede olan bir sanatçı, ister sanatçılarını temsil eden bir menajer, isterseniz kendi alanında öne çıkan bir profesyonel olun; web siteniz dijitaldeki en prestijli imzanızdır. Sıradan hazır şablonlar gerçek duruşunuzu yansıtmaz.</p>
-          <p data-en="I build fast, serverless, lightweight websites hosted cleanly via GitHub. Once your site is live, I hand over all repository and domain credentials directly to you—giving you complete independence." data-tr="Ben size ağır veritabanlarına ve sürekli sunucu masraflarına boğulmayan, GitHub altyapısıyla ışık hızında çalışan modern siteler kuruyorum. Siteniz yayına alındığında tüm GitHub kaynak kodlarını ve yönetim bilgilerini size teslim ederek tam bağımsızlık sağlıyorum.">Ben size ağır veritabanlarına ve sürekli sunucu masraflarına boğulmayan, GitHub altyapısıyla ışık hızında çalışan modern siteler kuruyorum. Siteniz yayına alındığında tüm GitHub kaynak kodlarını ve yönetim bilgilerini size teslim ederek tam bağımsızlık sağlıyorum.</p>
+          <p data-en="Whether you are a recording artist, a talent manager, an executive, or an independent brand; your website is your most prestigious digital signature." data-tr="İster sahnede olan bir sanatçı, ister sanatçılarını temsil eden bir menajer olun; web siteniz dijitaldeki en prestijli imzanızdır.">İster sahnede olan bir sanatçı, ister sanatçılarını temsil eden bir menajer olun; web siteniz dijitaldeki en prestijli imzanızdır.</p>
           <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
             <a class="btn-outline" href="https://instagram.com" rel="noopener" target="_blank">Instagram (@mahmutgaziavci34) ↗</a>
-            <a class="btn-outline" href="https://github.com" rel="noopener" target="_blank">GitHub (@mahmutgaziavci) ↗</a>
           </div>
         </div>
-        <div class="metrics-grid">
+              <div class="metrics-grid">
           <div class="metric-box">
             <strong>100%</strong>
             <span data-en="Bespoke Personal Design" data-tr="Şahsınıza Özel Özgün Tasarım">Şahsınıza Özel Özgün Tasarım</span>
           </div>
           <div class="metric-box">
-            <strong>GitHub</strong>
-            <span data-en="Full Code & Repo Handover" data-tr="Tam Kaynak Kod & Repo Devri">Tam Kaynak Kod & Repo Devri</span>
+            <strong>1:1</strong>
+            <span data-en="Direct Founder Craftsmanship" data-tr="Aracısız Doğrudan İşçilik">Aracısız Doğrudan İşçilik</span>
           </div>
           <div class="metric-box">
             <strong>0 ₺</strong>
@@ -341,25 +376,12 @@
           <span class="sec-num" data-en="02 / SERVICES" data-tr="02 / HİZMETLER">02 / HİZMETLER</span>
           <h2 data-en="What I build for you." data-tr="Sizin için neler tasarlıyorum?">Sizin için neler tasarlıyorum?</h2>
         </div>
-        <p class="sec-sub" data-en="Focused, high-impact digital identities tailored to individuals, artists, and businesses." data-tr="Kişisel markalar, sanatçılar, menajerler ve işletmeler için nokta atışı dijital çözümler.">Kişisel markalar, sanatçılar, menajerler ve işletmeler için nokta atışı dijital çözümler.</p>
+        <p class="sec-sub" data-en="Focused, high-impact digital identities..." data-tr="Kişisel markalar, sanatçılar, menajerler ve işletmeler için nokta atışı dijital çözümler.">Kişisel markalar, sanatçılar, menajerler ve işletmeler için nokta atışı dijital çözümler.</p>
       </div>
 
       <div class="grid-3">
-        <div class="card">
-          <span class="card-idx">01</span>
-          <h3 data-en="Artist & Management Websites" data-tr="Sanatçı & Menajerlik Siteleri">Sanatçı & Menajerlik Siteleri</h3>
-          <p data-en="Official showcase sites featuring discography, music videos, Spotify/YouTube links, press kits, and direct booking request forms." data-tr="Biyografi, klipler, Spotify/YouTube bağlantıları, basın kiti ve doğrudan konser/organizasyon talep formu içeren resmî sanatçı siteleri.">Biyografi, klipler, Spotify/YouTube bağlantıları, basın kiti ve doğrudan konser/organizasyon talep formu içeren resmî sanatçı siteleri.</p>
-        </div>
-        <div class="card">
-          <span class="card-idx">02</span>
-          <h3 data-en="Personal Brand & Executive Sites" data-tr="Şahsa Özel Prestij Siteleri">Şahsa Özel Prestij Siteleri</h3>
-          <p data-en="Editorial digital business cards and portfolios for founders, doctors, lawyers, architects, and consultants." data-tr="Kurucular, doktorlar, avukatlar, mimarlar ve danışmanlar için güven veren, sade ve yüksek prestijli kişisel web siteleri.">Kurucular, doktorlar, avukatlar, mimarlar ve danışmanlar için güven veren, sade ve yüksek prestijli kişisel web siteleri.</p>
-        </div>
-        <div class="card">
-          <span class="card-idx">03</span>
-          <h3 data-en="Modern Company Showcases" data-tr="Modern Tanıtım & Firma Siteleri">Modern Tanıtım & Firma Siteleri</h3>
-          <p data-en="Fast, clean, conversion-driven websites for service businesses looking to stand out with modern aesthetics." data-tr="Hizmetlerini ve referanslarını modern bir arayüzle sunmak isteyen işletmeler için hızlı ve dönüşüm odaklı tanıtım siteleri.">Hizmetlerini ve referanslarını modern bir arayüzle sunmak isteyen işletmeler için hızlı ve dönüşüm odaklı tanıtım siteleri.</p>
-        </div>
+        <!-- 01: Sanatçı & Menajerlik Siteleri, 02: Şahsa Özel Prestij Siteleri ve 03: Modern Tanıtım & Firma Siteleri kart içerikleri -->
+      </div>
         <div class="card">
           <span class="card-idx">04</span>
           <h3 data-en="Launch & Campaign Pages" data-tr="Lansman & Kampanya Sayfaları">Lansman & Kampanya Sayfaları</h3>
@@ -367,8 +389,8 @@
         </div>
         <div class="card">
           <span class="card-idx">05</span>
-          <h3 data-en="GitHub Hosting & Domain Setup" data-tr="GitHub Kurulum & Alan Adı Bağlantısı">GitHub Kurulum & Alan Adı Bağlantısı</h3>
-          <p data-en="Zero-downtime GitHub Pages deployment, SSL security certificate, and custom .com / .com.tr domain configuration." data-tr="Kesintisiz GitHub altyapısı kurulumu, ücretsiz SSL güvenlik sertifikası ve özel alan adınızın (.com / .com.tr) eksiksiz bağlanması.">Kesintisiz GitHub altyapısı kurulumu, ücretsiz SSL güvenlik sertifikası ve özel alan adınızın (.com / .com.tr) eksiksiz bağlanması.</p>
+          <h3 data-en="Turnkey Hosting & Domain Setup" data-tr="Anahtar Teslim Kurulum & Alan Adı">Anahtar Teslim Kurulum & Alan Adı</h3>
+          <p data-en="Zero-downtime deployment, SSL security certificate, and custom .com / .com.tr domain configuration." data-tr="Kesintisiz altyapı kurulumu, ücretsiz SSL güvenlik sertifikası ve özel alan adınızın (.com / .com.tr) eksiksiz bağlanması.">Kesintisiz altyapı kurulumu, ücretsiz SSL güvenlik sertifikası ve özel alan adınızın (.com / .com.tr) eksiksiz bağlanması.</p>
         </div>
         <div class="card">
           <span class="card-idx">06</span>
@@ -383,7 +405,7 @@
       <div class="sec-head">
         <div>
           <span class="sec-num" data-en="03 / WORKFLOW" data-tr="03 / ÇALIŞMA DÜZENİ">03 / ÇALIŞMA DÜZENİ</span>
-          <h2 data-en="From idea to GitHub handover." data-tr="Fikirden GitHub teslimine net süreç.">Fikirden GitHub teslimine net süreç.</h2>
+          <h2 data-en="From idea to turnkey handover." data-tr="Fikirden anahtar teslime net süreç.">Fikirden anahtar teslime net süreç.</h2>
         </div>
         <p class="sec-sub" data-en="Clear steps, rapid execution, and complete ownership at delivery." data-tr="Gereksiz toplantılar olmadan hızlı ilerleyen, şeffaf ve tek seferde tamamlanan 4 adımlı çalışma planı.">Gereksiz toplantılar olmadan hızlı ilerleyen, şeffaf ve tek seferde tamamlanan 4 adımlı çalışma planı.</p>
       </div>
@@ -401,17 +423,16 @@
         <div class="card">
           <span class="card-idx">03</span>
           <h3 data-en="Live Preview & Domain" data-tr="Canlı Yayın & Domain">Canlı Yayın & Domain</h3>
-          <p data-en="Your site goes live on GitHub with SSL and your custom domain connected." data-tr="Sitenizi GitHub üzerinde yayına alıyor, alan adınızı ve SSL güvenlik ayarlarını aktif ediyorum.">Sitenizi GitHub üzerinde yayına alıyor, alan adınızı ve SSL güvenlik ayarlarını aktif ediyorum.</p>
+          <p data-en="Your site goes live with SSL and your custom domain connected." data-tr="Sitenizi yüksek hızda yayına alıyor, alan adınızı ve SSL güvenlik ayarlarını aktif ediyorum.">Sitenizi yüksek hızda yayına alıyor, alan adınızı ve SSL güvenlik ayarlarını aktif ediyorum.</p>
         </div>
         <div class="card">
           <span class="card-idx">04</span>
-          <h3 data-en="Full GitHub Handover" data-tr="GitHub Bilgileriyle Teslim">GitHub Bilgileriyle Teslim</h3>
-          <p data-en="I deliver all GitHub credentials and source files directly to you. The site is 100% yours." data-tr="Tüm kaynak kodları ve GitHub hesap/depo bilgilerini size teslim ediyorum; sitenizin tam kontrolü sizde kalıyor.">Tüm kaynak kodları ve GitHub hesap/depo bilgilerini size teslim ediyorum; sitenizin tam kontrolü sizde kalıyor.</p>
+          <h3 data-en="Full Turnkey Handover" data-tr="Tam Erişimle Teslim">Tam Erişimle Teslim</h3>
+          <p data-en="I deliver all credentials and source files directly to you. The site is 100% yours." data-tr="Tüm kaynak kodları ve yönetim bilgilerini size teslim ediyorum; sitenizin tam kontrolü sizde kalıyor.">Tüm kaynak kodları ve yönetim bilgilerini size teslim ediyorum; sitenizin tam kontrolü sizde kalıyor.</p>
         </div>
       </div>
     </div>
   </section>
-
   <section id="projeler">
     <div class="container">
       <div class="sec-head">
@@ -419,54 +440,43 @@
           <span class="sec-num" data-en="04 / SELECTED WORKS" data-tr="04 / SEÇİLİ PROJELER">04 / SEÇİLİ PROJELER</span>
           <h2 data-en="Crafted by Mahmut Gazi Avcı." data-tr="İmzamı taşıyan çalışmalar.">İmzamı taşıyan çalışmalar.</h2>
         </div>
-        <p class="sec-sub" data-en="A selection of personal, artistic, and commercial web experiences built from the ground up." data-tr="Sanatçı vitrinlerinden özel markalara kadar sıfırdan tasarlayıp yayına aldığım seçili web çalışmaları.">Sanatçı vitrinlerinden özel markalara kadar sıfırdan tasarlayıp yayına aldığım seçili web çalışmaları.</p>
+        <p class="sec-sub" data-en="A selection of artistic, corporate, and commercial web experiences built from the ground up." data-tr="Yapım şirketlerinden kurumsal hizmet markalarına kadar sıfırdan tasarlayıp yayına aldığım seçili web çalışmaları.">Yapım şirketlerinden kurumsal hizmet markalarına kadar sıfırdan tasarlayıp yayına aldığım seçili web çalışmaları.</p>
       </div>
       <div class="projects-grid">
+        <!-- AFM Yapım ve Bursa Beyaz Eşya Servisi projelerinin yer aldığı seçili işler ve "Sıradaki Proje Sizin Olsun" kartı HTML içeriği -->
         <article class="project-card">
           <div>
-            <span class="project-cat" data-en="OFFICIAL ARTIST SHOWCASE" data-tr="RESMÎ SANATÇI WEB SİTESİ">RESMÎ SANATÇI WEB SİTESİ</span>
-            <h3>Burak Bulut — Official</h3>
-            <p data-en="Editorial artist showcase featuring biography, music archive, official YouTube releases, digital platform links, and a serverless management booking request form." data-tr="Sanatçının biyografisi, müzik arşivi, resmî video klipleri, dijital platform bağlantıları ve menajerlik iletişim/rezervasyon sistemini bir araya getiren editoryal sanatçı web sitesi.">Sanatçının biyografisi, müzik arşivi, resmî video klipleri, dijital platform bağlantıları ve menajerlik iletişim/rezervasyon sistemini bir araya getiren editoryal sanatçı web sitesi.</p>
-          </div>
-          <div class="project-footer">
-            <span data-en="Design & Code: Mahmut Gazi Avcı" data-tr="Tasarım & Kodlama: Mahmut Gazi Avcı">Tasarım & Kodlama: Mahmut Gazi Avcı</span>
-            <a class="btn-outline" data-en="Visit Site ↗" data-tr="Siteyi İncele ↗" href="https://github.io" rel="noopener" target="_blank">Siteyi İncele ↗</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div>
-            <span class="project-cat" data-en="PRODUCTION & MEDIA" data-tr="YAPIM & MEDYA">YAPIM & MEDYA</span>
+            <span class="project-cat" data-en="CINEMA & PRODUCTION" data-tr="SİNEMA & PRODÜKSİYON">SİNEMA & PRODÜKSİYON</span>
             <h3>AFM Yapım</h3>
-            Sinema, televizyon ve yapım sektörüne yönelik marka kimliğini ön plana çıkaran modern, hızlı ve SEO uyumlu dijital vitrin.</p>
+            <p>1996’dan beri sinema filmi, televizyon ve prodüksiyon projeleri geliştiren AFM Yapım için hazırlanan modern, hızlı ve SEO uyumlu dijital vitrin.</p>
           </div>
           <div class="project-footer">
-            <span data-en="Design & Code: Mahmut Gazi Avcı" data-tr="Tasarım & Kodlama: Mahmut Gazi Avcı">Tasarım & Kodlama: Mahmut Gazi Avcı</span>
-            <a class="btn-outline" data-en="Request Similar →" data-tr="Benzer Proje İste →" href="#iletisim">Benzer Proje İste →</a>
+            <span>Tasarım & Kodlama: Mahmut Gazi Avcı</span>
+            <a class="btn-outline" href="https://afmyapim.com" rel="noopener" target="_blank">Siteyi İncele ↗</a>
           </div>
         </article>
 
         <article class="project-card">
           <div>
-            <span class="project-cat" data-en="TECHNICAL SERVICE & LOCAL" data-tr="TEKNİK SERVİS & YEREL MARKA">TEKNİK SERVİS & YEREL MARKA</span>
-            <h3>BSM Yıldırım Soğutma</h3>
-            <p data-en="Mobile-first service website engineered for rapid customer contact and regional search visibility in Bursa." data-tr="Bursa genelinde hizmet veren teknik servis markası için hızlı iletişim ve mobil öncelikli kullanıcı deneyimi sunan web sitesi.">Bursa genelinde hizmet veren teknik servis markası için hızlı iletişim ve mobil öncelikli kullanıcı deneyimi sunan web sitesi.</p>
+            <span class="project-cat" data-en="TECHNICAL SERVICE & CORPORATE" data-tr="TEKNİK SERVİS & KURUMSAL">TEKNİK SERVİS & KURUMSAL</span>
+            <h3>Bursa Beyaz Eşya Servisi | Yıldırım Soğutma Teknik Servis</h3>
+            <p>Bursa genelinde beyaz eşya, kombi, klima ve TV teknik servis hizmeti sunan marka için hızlı iletişim ve yüksek Google görünürlüğü sağlayan web sitesi.</p>
           </div>
           <div class="project-footer">
-            <span data-en="Design & Code: Mahmut Gazi Avcı" data-tr="Tasarım & Kodlama: Mahmut Gazi Avcı">Tasarım & Kodlama: Mahmut Gazi Avcı</span>
-            <a class="btn-outline" data-en="Request Similar →" data-tr="Benzer Proje İste →" href="#iletisim">Benzer Proje İste →</a>
+            <span>Tasarım & Kodlama: Mahmut Gazi Avcı</span>
+            <a class="btn-outline" href="https://bursabeyazesyaservisi.tr" rel="noopener" target="_blank">Siteyi İncele ↗</a>
           </div>
         </article>
 
         <article class="project-card">
           <div>
             <span class="project-cat" data-en="YOUR NEXT PROJECT" data-tr="SIRADAKİ PROJE SİZİN OLSUN">SIRADAKİ PROJE SİZİN OLSUN</span>
-            <h3 data-en="Your Personal Website" data-tr="Kişisel & Özel Web Siteniz">Kişisel & Özel Web Siteniz</h3>
-            <p data-en="Want a bespoke website for your artistic career, management roster, or personal brand? Built cleanly and handed over with full GitHub ownership." data-tr="Sanat kariyeriniz, menajerlik çalışmalarınız veya kişisel markanız için prestijli bir web sitesi mi kurmak istiyorsunuz? Projenizi birlikte hayata geçirelim.">Sanat kariyeriniz, menajerlik çalışmalarınız veya kişisel markanız için prestijli bir web sitesi mi kurmak istiyorsunuz? Projenizi birlikte hayata geçirelim.</p>
+            <h3>Kişisel & Özel Web Siteniz</h3>
+            <p>Sanat kariyeriniz, menajerlik çalışmalarınız veya kişisel markanız için prestijli bir web sitesi mi kurmak istiyorsunuz? Projenizi birlikte hayata geçirelim.</p>
           </div>
           <div class="project-footer">
-            <span data-en="Turnkey GitHub Delivery" data-tr="GitHub Anahtar Teslim">GitHub Anahtar Teslim</span>
-            <a class="btn-primary" data-en="Start Now →" data-tr="Hemen Başlat →" href="#iletisim">Hemen Başlat →</a>
+            <span>Anahtar Teslim Kurulum</span>
+            <a class="btn-primary" href="#iletisim">Hemen Başlat →</a>
           </div>
         </article>
       </div>
@@ -479,7 +489,7 @@
           <span class="sec-num" data-en="05 / PACKAGES" data-tr="05 / PAKETLER">05 / PAKETLER</span>
           <h2 data-en="Transparent one-time investment." data-tr="Net kapsam, tek seferlik yatırım.">Net kapsam, tek seferlik yatırım.</h2>
         </div>
-        <p class="sec-sub" data-en="One-time project pricing. Delivered with full GitHub source code and zero recurring fees." data-tr="Tüm paketler tek seferlik proje bedelidir. İş bitiminde GitHub kaynak kodları ve erişim bilgileri tamamen size devredilir.">Tüm paketler tek seferlik proje bedelidir. İş bitiminde GitHub kaynak kodları ve erişim bilgileri tamamen size devredilir.</p>
+        <p class="sec-sub" data-en="One-time project pricing. Delivered with full source code and zero recurring fees." data-tr="Tüm paketler tek seferlik proje bedelidir. İş bitiminde tüm kaynak kodlar ve erişim bilgileri tamamen size devredilir.">Tüm paketler tek seferlik proje bedelidir. İş bitiminde tüm kaynak kodlar ve erişim bilgileri tamamen size devredilir.</p>
       </div>
       <div class="pricing-grid">
         <div class="price-card">
@@ -487,13 +497,13 @@
             <span class="card-idx" data-en="ESSENTIAL" data-tr="KİŞİSEL VİTRİN">KİŞİSEL VİTRİN</span>
             <h3 data-en="Starter" data-tr="Başlangıç">Başlangıç</h3>
             <div class="price-val">15.900 TL</div>
-            <span class="price-sub" data-en="One-time project · GitHub handover" data-tr="Tek seferlik proje · GitHub teslim">Tek seferlik proje · GitHub teslim</span>
+            <span class="price-sub" data-en="One-time project · Turnkey handover" data-tr="Tek seferlik proje · Anahtar teslim">Tek seferlik proje · Anahtar teslim</span>
             <ul class="price-list">
               <li data-en="Bespoke single-page editorial design" data-tr="Şahsınıza özel tek sayfa tasarım">Şahsınıza özel tek sayfa tasarım</li>
               <li data-en="100% mobile-first responsiveness" data-tr="%100 mobil uyumlu arayüz">%100 mobil uyumlu arayüz</li>
               <li data-en="Direct contact / booking request form" data-tr="Akıllı başvuru & talep formu">Akıllı başvuru & talep formu</li>
-              <li data-en="GitHub setup & SSL certificate" data-tr="GitHub yayını & SSL sertifikası">GitHub yayını & SSL sertifikası</li>
-              <li data-en="Full GitHub repository handover" data-tr="Tam GitHub erişim bilgisi teslimi">Tam GitHub erişim bilgisi teslimi</li>
+              <li data-en="Live deployment & SSL certificate" data-tr="Canlı yayın & SSL sertifikası">Canlı yayın & SSL sertifikası</li>
+              <li data-en="Full source code & credential handover" data-tr="Tam erişim bilgisi ve kod teslimi">Tam erişim bilgisi ve kod teslimi</li>
             </ul>
           </div>
           <a class="btn-outline" data-en="Select Starter →" data-tr="Başlangıç İçin Başvur →" href="#iletisim" onclick="selectPackage('Başlangıç (15.900 TL)')">Başlangıç İçin Başvur →</a>
@@ -505,14 +515,14 @@
             <span class="card-idx" data-en="ARTIST & SIGNATURE" data-tr="SANATÇI & PRESTİJ">SANATÇI & PRESTİJ</span>
             <h3 data-en="Signature Pro" data-tr="Profesyonel">Profesyonel</h3>
             <div class="price-val">34.900 TL</div>
-            <span class="price-sub" data-en="One-time project · GitHub handover" data-tr="Tek seferlik proje · GitHub teslim">Tek seferlik proje · GitHub teslim</span>
+            <span class="price-sub" data-en="One-time project · Turnkey handover" data-tr="Tek seferlik proje · Anahtar teslim">Tek seferlik proje · Anahtar teslim</span>
             <ul class="price-list">
               <li data-en="Editorial luxury multi-section design" data-tr="Editoryal lüks çok bölümlü tasarım">Editoryal lüks çok bölümlü tasarım</li>
               <li data-en="Artist discography, video & press showcase" data-tr="Sanatçı medya, klip & portfolyo vitrini">Sanatçı medya, klip & portfolyo vitrini</li>
               <li data-en="Turkish & English (TR/EN) switch" data-tr="Türkçe & İngilizce (TR/EN) dil desteği">Türkçe & İngilizce (TR/EN) dil desteği</li>
               Google isim kimliği & teknik SEO</li>
               <li data-en="Custom domain connection (.com)" data-tr="Özel alan adı bağlantısı (.com)">Özel alan adı bağlantısı (.com)</li>
-              <li data-en="Full GitHub repository handover" data-tr="Tam GitHub erişim bilgisi teslimi">Tam GitHub erişim bilgisi teslimi</li>
+              <li data-en="Full source code & credential handover" data-tr="Tam erişim bilgisi ve kod teslimi">Tam erişim bilgisi ve kod teslimi</li>
             </ul>
           </div>
           <a class="btn-primary" data-en="Select Signature Pro →" data-tr="Profesyonel Paket Seç →" href="#iletisim" onclick="selectPackage('Profesyonel (34.900 TL)')">Profesyonel Paket Seç →</a>
@@ -523,40 +533,39 @@
             <span class="card-idx" data-en="AGENCY & ROSTER" data-tr="MENAJERLİK & KURUMSAL">MENAJERLİK & KURUMSAL</span>
             <h3 data-en="Executive" data-tr="Kurumsal & Özel">Kurumsal & Özel</h3>
             <div class="price-val">59.900 TL</div>
-            <span class="price-sub" data-en="One-time project · GitHub handover" data-tr="Tek seferlik proje · GitHub teslim">Tek seferlik proje · GitHub teslim</span>
+            <span class="price-sub" data-en="One-time project · Turnkey handover" data-tr="Tek seferlik proje · Anahtar teslim">Tek seferlik proje · Anahtar teslim</span>
             <ul class="price-list">
               <li data-en="Multi-artist roster or multi-page architecture" data-tr="Çoklu sanatçı listesi veya çok sayfalı mimari">Çoklu sanatçı listesi veya çok sayfalı mimari</li>
               <li data-en="Bespoke interactive UI & animations" data-tr="Özel etkileşimli arayüz ve geçişler">Özel etkileşimli arayüz ve geçişler</li>
               <li data-en="Multi-language & international SEO" data-tr="Çoklu dil & uluslararası arama altyapısı">Çoklu dil & uluslararası arama altyapısı</li>
               <li data-en="Custom booking & press workflows" data-tr="Özel rezervasyon & basın kiti kurgusu">Özel rezervasyon & basın kiti kurgusu</li>
-              <li data-en="Full GitHub organization handover" data-tr="Tam GitHub depo & kod teslimi">Tam GitHub depo & kod teslimi</li>
+              <li data-en="Full ownership & source file handover" data-tr="Tam mülkiyet & kaynak dosya teslimi">Tam mülkiyet & kaynak dosya teslimi</li>
             </ul>
           </div>
           <a class="btn-outline" data-en="Select Executive →" data-tr="Kurumsal Teklif Al →" href="#iletisim" onclick="selectPackage('Kurumsal & Özel (59.900 TL)')">Kurumsal Teklif Al →</a>
         </div>
       </div>
 
-      <div class="pricing-note" data-en="Note: Prices are one-time project fees. Domain registration (.com / .com.tr) belongs directly to the client. All GitHub source files and repository credentials are transferred in full upon completion." data-tr="Bilgilendirme: Belirtilen tutarlar tek seferlik tasarım ve geliştirme bedelidir. Alan adı (.com / .com.tr) doğrudan kendi adınıza tescil edilir; iş tamamlandığında tüm GitHub kaynak kodları ve yönetim bilgileri size teslim edilir.">
-        Bilgilendirme: Belirtilen tutarlar tek seferlik tasarım ve geliştirme bedelidir. Alan adı (.com / .com.tr) doğrudan kendi adınıza tescil edilir; iş tamamlandığında tüm GitHub kaynak kodları ve yönetim bilgileri size teslim edilir.
+      <div class="pricing-note" data-en="Note: Prices are one-time project fees. Domain registration (.com / .com.tr) belongs directly to the client. All source files and access credentials are transferred in full upon completion." data-tr="Bilgilendirme: Belirtilen tutarlar tek seferlik tasarım ve geliştirme bedelidir. Alan adı (.com / .com.tr) doğrudan kendi adınıza tescil edilir; iş tamamlandığında tüm kaynak kodlar ve yönetim bilgileri size teslim edilir.">
+        Bilgilendirme: Belirtilen tutarlar tek seferlik tasarım ve geliştirme bedelidir. Alan adı (.com / .com.tr) doğrudan kendi adınıza tescil edilir; iş tamamlandığında tüm kaynak kodlar ve yönetim bilgileri size teslim edilir.
       </div>
     </div>
   </section>
-
   <section id="teslimat">
     <div class="container">
       <div class="sec-head">
         <div>
           <span class="sec-num" data-en="06 / TURNKEY OWNERSHIP" data-tr="06 / SÜREKLİLİK & TESLİMAT">06 / SÜREKLİLİK & TESLİMAT</span>
-          <h2 data-en="Zero dependency. Full GitHub ownership." data-tr="Bağımlılık yok. Tam GitHub mülkiyeti.">Bağımlılık yok. Tam GitHub mülkiyeti.</h2>
+          <h2 data-en="Zero dependency. Full ownership." data-tr="Bağımlılık yok. Tam mülkiyet.">Bağımlılık yok. Tam mülkiyet.</h2>
         </div>
-        <p class="sec-sub" data-en="Built on GitHub so you never pay monthly hosting or get locked into an agency." data-tr="Projenizi tamamladıktan sonra sizi aylık bakım faturalarına bağlamıyor, tüm kontrolü size bırakıyorum.">Projenizi tamamladıktan sonra sizi aylık bakım faturalarına bağlamıyor, tüm kontrolü size bırakıyorum.</p>
+        <p class="sec-sub" data-en="Engineered cleanly so you never pay forced monthly maintenance or get locked into an agency." data-tr="Projenizi tamamladıktan sonra sizi aylık bakım faturalarına bağlamıyor, tüm kontrolü size bırakıyorum.">Projenizi tamamladıktan sonra sizi aylık bakım faturalarına bağlamıyor, tüm kontrolü size bırakıyorum.</p>
       </div>
 
       <div class="handover-box">
         <div>
-          <span class="card-idx" data-en="GITHUB INFRASTRUCTURE" data-tr="GITHUB ALTYAPISI">GITHUB ALTYAPISI</span>
-          <h3 style="font-family: var(--serif); font-size: 2.1rem; font-weight: 400; margin-bottom: 16px;" data-en="Your site lives on GitHub. The keys belong to you." data-tr="Siteniz GitHub güvencesiyle yayında kalır, anahtarları sizde olur.">Siteniz GitHub güvencesiyle yayında kalır, anahtarları sizde olur.</h3>
-          <p style="color: var(--text-muted); font-size: 0.96rem; margin-bottom: 20px;" data-en="Instead of complex servers that crash or require monthly maintenance fees, I deploy your website cleanly on GitHub Pages. When the work is done, I transfer the repository and access credentials to you—completing the project cleanly in one go." data-tr="Sürekli güncelleme isteyen, çöken veya her ay sunucu/bakım ücreti çıkaran karmaşık sistemler yerine sitenizi dünya standardı olan GitHub Pages altyapısıyla kuruyorum. İş bittiğinde tüm GitHub giriş bilgilerini ve kaynak kodları size teslim ederek süreci tertemiz noktalıyorum.">Sürekli güncelleme isteyen, çöken veya her ay sunucu/bakım ücreti çıkaran karmaşık sistemler yerine sitenizi dünya standardı olan GitHub Pages altyapısıyla kuruyorum. İş bittiğinde tüm GitHub giriş bilgilerini ve kaynak kodları size teslim ederek süreci tertemiz noktalıyorum.</p>
+          <span class="card-idx" data-en="CLEAN ARCHITECTURE" data-tr="MODERN ALTYAPI">MODERN ALTYAPI</span>
+          <h3 style="font-family: var(--serif); font-size: 2.1rem; font-weight: 400; margin-bottom: 16px;" data-en="Your site stays online cleanly. The keys belong to you." data-tr="Siteniz yüksek hızda yayında kalır, anahtarları sizde olur.">Siteniz yüksek hızda yayında kalır, anahtarları sizde olur.</h3>
+          <p style="color: var(--text-muted); font-size: 0.96rem; margin-bottom: 20px;" data-en="Instead of complex servers that crash or require monthly maintenance fees, I deploy your website on a lightweight, modern infrastructure. When the work is done, I transfer all source files and access credentials to you—completing the project cleanly in one go." data-tr="Sürekli güncelleme isteyen, çöken veya her ay sunucu/bakım ücreti çıkaran karmaşık sistemler yerine sitenizi hafif, güvenli ve modern bir altyapıyla kuruyorum. İş bittiğinde tüm giriş bilgilerini ve kaynak kodları size teslim ederek süreci tertemiz noktalıyorum.">Sürekli güncelleme isteyen, çöken veya her ay sunucu/bakım ücreti çıkaran karmaşık sistemler yerine sitenizi hafif, güvenli ve modern bir altyapıyla kuruyorum. İş bittiğinde tüm giriş bilgilerini ve kaynak kodları size teslim ederek süreci tertemiz noktalıyorum.</p>
           <a class="btn-primary" data-en="Request Turnkey Site →" data-tr="Anahtar Teslim Site İste →" href="#iletisim">Anahtar Teslim Site İste →</a>
         </div>
         <div class="handover-items">
@@ -565,12 +574,12 @@
             <span data-en="Readable, fast HTML5, CSS3, and JavaScript files with zero bloat." data-tr="Gereksiz eklenti yükü olmayan, ışık hızında açılan saf kod yapısı.">Gereksiz eklenti yükü olmayan, ışık hızında açılan saf kod yapısı.</span>
           </div>
           <div class="h-item">
-            <strong data-en="Zero Monthly Hosting Bills" data-tr="Aylık Sunucu Faturası Yok">Aylık Sunucu Faturası Yok</strong>
-            <span data-en="GitHub Pages keeps your site online reliably with free SSL." data-tr="GitHub altyapısı sayesinde siteniz yüksek hızda ve ücretsiz SSL ile yayında kalır.">GitHub altyapısı sayesinde siteniz yüksek hızda ve ücretsiz SSL ile yayında kalır.</span>
+            <strong data-en="Zero Monthly Agency Bills" data-tr="Aylık Ajans Faturası Yok">Aylık Ajans Faturası Yok</strong>
+            <span data-en="Reliable infrastructure keeps your site online with free SSL." data-tr="Güvenli altyapı sayesinde siteniz yüksek hızda ve ücretsiz SSL ile yayında kalır.">Güvenli altyapı sayesinde siteniz yüksek hızda ve ücretsiz SSL ile yayında kalır.</span>
           </div>
           <div class="h-item">
             <strong data-en="Complete Credential Transfer" data-tr="Tam Hesap ve Erişim Devri">Tam Hesap ve Erişim Devri</strong>
-            <span data-en="All repository, domain, and deployment details are handed over upon launch." data-tr="Yayın onayının ardından tüm GitHub bilgileri size iletilir ve proje tamamlanır.">Yayın onayının ardından tüm GitHub bilgileri size iletilir ve proje tamamlanır.</span>
+            <span data-en="All repository, domain, and deployment details are handed over upon launch." data-tr="Yayın onayının ardından tüm yönetim bilgileri size iletilir ve proje tamamlanır.">Yayın onayının ardından tüm yönetim bilgileri size iletilir ve proje tamamlanır.</span>
           </div>
         </div>
       </div>
@@ -583,20 +592,20 @@
           <span class="sec-num" data-en="07 / FAQ" data-tr="07 / SIK SORULANLAR">07 / SIK SORULANLAR</span>
           <h2 data-en="Common questions." data-tr="Merak edilenler.">Merak edilenler.</h2>
         </div>
-        <p class="sec-sub" data-en="Clear answers before we begin crafting your digital presence." data-tr="Projenize başlamadan önce süreç ve GitHub teslim modeli hakkında kısa cevaplar.">Projenize başlamadan önce süreç ve GitHub teslim modeli hakkında kısa cevaplar.</p>
+        <p class="sec-sub" data-en="Clear answers before we begin crafting your digital presence." data-tr="Projenize başlamadan önce süreç ve anahtar teslim modeli hakkında kısa cevaplar.">Projenize başlamadan önce süreç ve anahtar teslim modeli hakkında kısa cevaplar.</p>
       </div>
       <div class="faq-list">
         <details>
           <summary data-en="How long does it take to build my website?" data-tr="Web sitem ne kadar sürede hazırlanır?">Web sitem ne kadar sürede hazırlanır?</summary>
-          <p data-en="Personal and artist showcase sites are typically designed, coded, and deployed on GitHub within 5 to 12 business days depending on content readiness." data-tr="İçerik ve görselleriniz hazır olduğunda kişisel marka ve sanatçı web siteleri genellikle 5 ila 12 iş günü içerisinde tamamlanıp yayına alınır.">İçerik ve görselleriniz hazır olduğunda kişisel marka ve sanatçı web siteleri genellikle 5 ila 12 iş günü içerisinde tamamlanıp yayına alınır.</p>
+          <p data-en="Personal and artist showcase sites are typically designed, coded, and deployed within 5 to 12 business days depending on content readiness." data-tr="İçerik ve görselleriniz hazır olduğunda kişisel marka ve sanatçı web siteleri genellikle 5 ila 12 iş günü içerisinde tamamlanıp yayına alınır.">İçerik ve görselleriniz hazır olduğunda kişisel marka ve sanatçı web siteleri genellikle 5 ila 12 iş günü içerisinde tamamlanıp yayına alınır.</p>
         </details>
         <details>
           <summary data-en="What happens after the site is finished?" data-tr="Site bittikten sonraki süreç nasıl işliyor?">Site bittikten sonraki süreç nasıl işliyor?</summary>
-          <p data-en="Once your site is live and connected to your domain, I hand over all GitHub credentials and source files directly to you. There are no forced monthly retainers or hidden agency fees." data-tr="Siteniz yayına alınıp alan adınıza bağlandıktan sonra tüm GitHub hesap/depo bilgilerini ve kaynak kodları size teslim ediyorum. Zorunlu aylık bakım ücreti veya gizli gider bulunmaz.">Siteniz yayına alınıp alan adınıza bağlandıktan sonra tüm GitHub hesap/depo bilgilerini ve kaynak kodları size teslim ediyorum. Zorunlu aylık bakım ücreti veya gizli gider bulunmaz.</p>
+          <p data-en="Once your site is live and connected to your domain, I hand over all credentials and source files directly to you. There are no forced monthly retainers or hidden agency fees." data-tr="Siteniz yayına alınıp alan adınıza bağlandıktan sonra tüm hesap/depo bilgilerini ve kaynak kodları size teslim ediyorum. Zorunlu aylık bakım ücreti veya gizli gider bulunmaz.">Siteniz yayına alınıp alan adınıza bağlandıktan sonra tüm hesap/depo bilgilerini ve kaynak kodları size teslim ediyorum. Zorunlu aylık bakım ücreti veya gizli gider bulunmaz.</p>
         </details>
         <details>
           <summary data-en="Do I need to pay for hosting every month?" data-tr="Her ay sunucu (hosting) ücreti ödeyecek miyim?">Her ay sunucu (hosting) ücreti ödeyecek miyim?</summary>
-          <p data-en="No. Because your site runs on GitHub Pages infrastructure, you only renew your own domain name once a year. Hosting and SSL are completely free." data-tr="Hayır. Siteniz GitHub Pages altyapısıyla çalıştığı için aylık sunucu veya bakım faturası ödemezsiniz; yalnızca kendi alan adınızın (.com) yıllık yenilemesini yaparsınız.">Hayır. Siteniz GitHub Pages altyapısıyla çalıştığı için aylık sunucu veya bakım faturası ödemezsiniz; yalnızca kendi alan adınızın (.com) yıllık yenilemesini yaparsınız.</p>
+          <p data-en="No. Because your site runs on a modern serverless infrastructure, you only renew your own domain name once a year. Hosting and SSL are completely free." data-tr="Hayır. Siteniz modern bulut altyapısıyla çalıştığı için aylık sunucu veya bakım faturası ödemezsiniz; yalnızca kendi alan adınızın (.com) yıllık yenilemesini yaparsınız.">Hayır. Siteniz modern bulut altyapısıyla çalıştığı için aylık sunucu veya bakım faturası ödemezsiniz; yalnızca kendi alan adınızın (.com) yıllık yenilemesini yaparsınız.</p>
         </details>
         <details>
           <summary data-en="Can I request an artist or management portfolio site?" data-tr="Sanatçı veya menajerlik için özel site yaptırabilir miyim?">Sanatçı veya menajerlik için özel site yaptırabilir miyim?</summary>
@@ -605,7 +614,6 @@
       </div>
     </div>
   </section>
-
   <section id="iletisim">
     <div class="container">
       <div class="sec-head">
@@ -627,8 +635,8 @@
               <p data-en="Your project is designed and coded personally by Mahmut Gazi Avcı." data-tr="Projeniz aracı olmadan doğrudan Mahmut Gazi Avcı tarafından tasarlanır ve kodlanır.">Projeniz aracı olmadan doğrudan Mahmut Gazi Avcı tarafından tasarlanır ve kodlanır.</p>
             </div>
             <div class="note-card">
-              <small data-en="02 · GITHUB HANDOVER" data-tr="02 · GITHUB ANAHTAR TESLİM">02 · GITHUB ANAHTAR TESLİM</small>
-              <p data-en="Delivered cleanly with full repository ownership and zero monthly lock-in." data-tr="Yayın onayının ardından tüm GitHub bilgileri ve kodlar size devredilir.">Yayın onayının ardından tüm GitHub bilgileri ve kodlar size devredilir.</p>
+              <small data-en="02 · TURNKEY HANDOVER" data-tr="02 · ANAHTAR TESLİM DEVİR">02 · ANAHTAR TESLİM DEVİR</small>
+              <p data-en="Delivered cleanly with full repository ownership and zero monthly lock-in." data-tr="Yayın onayının ardından tüm yönetim bilgileri ve kodlar size devredilir.">Yayın onayının ardından tüm yönetim bilgileri ve kodlar size devredilir.</p>
             </div>
           </div>
         </div>
@@ -687,12 +695,11 @@
     <div class="container">
       <div class="footer-top">
         <a class="brand" href="#">
-          <span class="brand-mark">MGA</span>
+          <img alt="Mahmut Gazi Avcı Logo" class="brand-avatar" src="portre.jpg"/>
           <span>Mahmut Gazi Avcı</span>
         </a>
         <div class="social-links">
-          <a href="https://instagram.com" rel="noopener" target="_blank">Instagram ↗</a>
-          <a href="https://github.com" rel="noopener" target="_blank">GitHub ↗</a>
+          <a href="https://instagram.com" rel="noopener" target="_blank">Instagram (@mahmutgaziavci34) ↗</a>
         </div>
         <div class="legal-links">
           <button onclick="document.getElementById('kvkkModal').showModal()" type="button">KVKK Aydınlatma</button>
@@ -701,7 +708,7 @@
       </div>
       <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;">
         <span>© 2026 Mahmut Gazi Avcı. Tüm hakları saklıdır.</span>
-        <span>Kişisel Web Tasarımı &amp; GitHub Anahtar Teslim Altyapı</span>
+        <span>Kişisel Web Tasarımı &amp; Anahtar Teslim Dijital Kimlik</span>
       </div>
     </div>
   </footer>
@@ -724,7 +731,7 @@
       <button class="modal-close" onclick="document.getElementById('termsModal').close()" type="button">×</button>
     </div>
     <p style="font-size:0.9rem; color:var(--text-muted); line-height:1.65;">
-      Sunulan web tasarım ve geliştirme hizmetleri tek seferlik proje esaslıdır. Tasarım ve kodlama onayının ardından web sitesi GitHub Pages altyapısında yayına alınır ve tüm depo (repository) erişim bilgileri ile kaynak dosyalar müşteriye teslim edilir. Alan adı tescili doğrudan müşteri adına gerçekleştirilir.
+      Sunulan web tasarım ve geliştirme hizmetleri tek seferlik proje esaslıdır. Tasarım ve kodlama onayının ardından web sitesi yayına alınır ve tüm erişim bilgileri ile kaynak dosyalar müşteriye teslim edilir. Alan adı tescili doğrudan müşteri adına gerçekleştirilir.
     </p>
   </dialog>
 
@@ -796,3 +803,4 @@
   </script>
 </body>
 </html>
+
