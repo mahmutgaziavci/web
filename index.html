@@ -7,7 +7,7 @@
   <meta name="author" content="Mahmut Gazi Avcı">
   <meta name="application-name" content="Mahmut Gazi Avcı">
   <meta name="apple-mobile-web-app-title" content="Mahmut Gazi Avcı">
-  <meta name="description" content="Mahmut Gazi Avcı — Özel web tasarımı, dijital kimlik, SEO ve sanatçı, menajerlik, kurumsal markalar için profesyonel web geliştirme çözümleri.">
+  <meta name="description" content="Mahmut Gazi Avcı — Özel web tasarımı, dijital kimlik, teknik SEO rehberleri ve sanatçı, menajerlik, kurumsal markalar için profesyonel web çözümleri.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   
   <!-- Favicon & Google Arama Sonuçları İkonu (512x512 favicon.jpg) -->
@@ -138,7 +138,7 @@
     .cards-3,.projects,.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .cards-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
     .card{padding:26px;transition:transform .24s ease,border-color .24s ease,background .24s ease,box-shadow .24s ease}
-    .card:hover,.project:hover,.price-card:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.45);background:var(--surface2);box-shadow:0 20px 46px rgba(0,0,0,.2)}
+    .card:hover,.project:hover,.price-card:hover,.article-card:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.45);background:var(--surface2);box-shadow:0 20px 46px rgba(0,0,0,.2)}
     .card-index{display:block;color:var(--gold);font-size:.73rem;font-weight:700;margin-bottom:14px}
     h3{font-size:1.05rem;line-height:1.4;margin-bottom:9px}
     .card p,.project p{color:var(--muted);font-size:.86rem}
@@ -148,11 +148,18 @@
     .project p{margin-bottom:24px}
     .project-footer{border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.73rem}
     .project-footer a{color:var(--gold);font-weight:700}
-    .guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-    .guide-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px}
-    .guide-card h3{font:500 1.55rem/1.2 var(--serif);color:var(--text);margin-bottom:12px}
-    .guide-card p{color:var(--muted);font-size:.88rem;margin-bottom:12px}
-    .guide-card p:last-child{margin-bottom:0}
+
+    /* Özgün Makale & Bilgi Merkezi (AdSense İçerik Zenginliği) */
+    .articles-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+    .article-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .24s ease,border-color .24s ease,background .24s ease,box-shadow .24s ease}
+    .article-meta{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+    .article-card h3{font:500 1.65rem/1.2 var(--serif);color:var(--text);margin-bottom:14px}
+    .article-card p{color:var(--muted);font-size:.88rem;margin-bottom:14px;line-height:1.75}
+    .article-card p:last-of-type{margin-bottom:20px}
+    .article-footer{border-top:1px solid var(--line);padding-top:14px;display:flex;justify-content:space-between;align-items:center;font-size:.76rem;color:var(--muted)}
+    .article-read-btn{background:none;border:0;color:var(--gold);font-weight:700;cursor:pointer;font-size:.82rem;display:inline-flex;align-items:center;gap:5px}
+    .article-read-btn:hover{text-decoration:underline}
+
     .price-card{padding:29px 25px;position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:22px;transition:.25s}
     .price-card.featured{border-color:var(--gold);background:linear-gradient(150deg,rgba(212,175,55,.1),var(--surface) 48%);box-shadow:0 18px 48px rgba(212,175,55,.08)}
     .popular{position:absolute;right:18px;top:-12px;background:var(--gold);color:#151515;padding:4px 11px;border-radius:30px;font-size:.63rem;font-weight:800}
@@ -199,15 +206,17 @@
     .footer-links a,.footer-links button{background:none;border:0;color:var(--muted);cursor:pointer;font-size:.8rem;padding:0;transition:color .2s}
     .footer-links a:hover,.footer-links button:hover{color:var(--gold)}
     .footer-bottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    dialog{margin:auto;width:min(92%,680px);max-height:85vh;overflow-y:auto;padding:28px;border:1px solid rgba(255,255,255,.2);border-radius:17px;background:var(--surface);color:var(--text);box-shadow:0 25px 70px rgba(0,0,0,.6)}
-    dialog::backdrop{background:rgba(0,0,0,.78);backdrop-filter:blur(5px)}
-    .modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
-    .modal-head h3{font:500 1.6rem/1.2 var(--serif);margin:0}
-    .modal-close{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--surface2);color:var(--text);cursor:pointer;display:grid;place-items:center}
+    dialog{margin:auto;width:min(92%,720px);max-height:86vh;overflow-y:auto;padding:30px;border:1px solid rgba(255,255,255,.2);border-radius:17px;background:var(--surface);color:var(--text);box-shadow:0 25px 70px rgba(0,0,0,.65)}
+    dialog::backdrop{background:rgba(0,0,0,.8);backdrop-filter:blur(5px)}
+    .modal-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+    .modal-head h3{font:500 1.65rem/1.2 var(--serif);margin:0}
+    .modal-close{width:36px;height:36px;flex:0 0 auto;border-radius:50%;border:1px solid var(--line);background:var(--surface2);color:var(--text);cursor:pointer;display:grid;place-items:center}
     .modal-close:hover{border-color:var(--gold);color:var(--gold)}
-    .modal-copy{font-size:.86rem;color:var(--muted);line-height:1.7}
-    .modal-copy h4{color:var(--text);font-size:.95rem;margin:16px 0 6px}
-    .modal-copy p{margin-bottom:10px}
+    .modal-copy{font-size:.9rem;color:var(--muted);line-height:1.78}
+    .modal-copy h4{color:var(--text);font-size:1rem;margin:18px 0 8px}
+    .modal-copy p{margin-bottom:12px}
+    .modal-copy ul{margin:0 0 14px 18px}
+    .modal-copy li{margin-bottom:6px}
     ::selection{background:rgba(212,175,55,.28);color:var(--text)}
     a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 
@@ -235,7 +244,7 @@
       section.content-section{padding:70px 0}
       .section-head{display:block;margin-bottom:30px}
       .section-sub{margin-top:14px}
-      .about-grid,.contact-grid,.handover,.guide-grid{grid-template-columns:1fr;gap:28px}
+      .about-grid,.contact-grid,.handover,.articles-grid{grid-template-columns:1fr;gap:28px}
       .cards-3,.projects,.pricing{grid-template-columns:repeat(2,1fr)}
     }
     @media(max-width:560px){
@@ -253,7 +262,7 @@
       .marquee-track span{font-size:1rem;padding-inline:17px}
       section.content-section{padding:60px 0}
       .cards-3,.cards-4,.projects,.pricing,.metrics,.form-row{grid-template-columns:1fr}
-      .card,.project,.price-card,.guide-card{padding:22px}
+      .card,.project,.price-card,.article-card{padding:22px}
       .project{min-height:260px}
       .handover,.brief-form{padding:21px}
       .footer-top{align-items:flex-start;flex-direction:column}
@@ -276,7 +285,7 @@
       <a href="#anasayfa">Ana Sayfa</a>
       <a href="#hakkimda">Hakkımda</a>
       <a href="#hizmetler">Hizmetler</a>
-      <a href="#rehber">Rehber</a>
+      <a href="#makaleler">Rehber & Yazılar</a>
       <a href="#projeler">Projeler</a>
       <a href="#paketler">Paketler</a>
       <a href="#sss">SSS</a>
@@ -296,7 +305,7 @@
   <a href="#anasayfa">Ana Sayfa</a>
   <a href="#hakkimda">Hakkımda</a>
   <a href="#hizmetler">Hizmetler</a>
-  <a href="#rehber">Web Rehberi</a>
+  <a href="#makaleler">Rehber & Yazılar</a>
   <a href="#projeler">Projeler</a>
   <a href="#paketler">Paketler</a>
   <a href="#teslimat">Teslimat</a>
@@ -380,22 +389,64 @@
     </div>
   </section>
 
-  <section class="content-section" id="rehber">
+  <!-- Özgün İçerik ve Web Tasarım Bilgi Merkezi -->
+  <section class="content-section" id="makaleler">
     <div class="container">
       <div class="section-head">
-        <div><span class="section-kicker">03 / DİJİTAL KİMLİK REHBERİ</span><h2>Profesyonel bir web sitesi<br>neden fark yaratır?</h2></div>
-        <p class="section-sub">Dijital dünyada kalıcı bir iz bırakmak için tasarım, hız ve arama motoru uyumluluğunun temel ilkeleri.</p>
+        <div><span class="section-kicker">03 / BİLGİ MERKEZİ & REHBER</span><h2>Web tasarımı ve dijital<br>strateji notları.</h2></div>
+        <p class="section-sub">Sanatçılar, menajerlik ajansları ve işletmeler için modern web geliştirme, SEO ve kullanıcı deneyimi üzerine hazırladığım kapsamlı rehberler.</p>
       </div>
-      <div class="guide-grid">
-        <article class="guide-card">
-          <h3>Sosyal Medya Tek Başına Neden Yeterli Değildir?</h3>
-          <p>Sosyal medya platformları algoritmalara bağlı kiralık alanlardır. Görünürlüğünüz platform kurallarına göre her an değişebilir; ancak kendinize ait bir web sitesi tamamen sizin kontrolünüzde olan kalıcı bir dijital merkezdir.</p>
-          <p>Basın mensupları, organizatörler, markalar ve potansiyel müşteriler sizinle ilgili en güvenilir ve resmi bilgiye her zaman web siteniz üzerinden ulaşır.</p>
+      <div class="articles-grid">
+        <article class="article-card">
+          <div>
+            <div class="article-meta"><span>DİJİTAL KİMLİK</span><span>•</span><span>4 DK OKUMA</span></div>
+            <h3>Sanatçılar ve Menajerler İçin Resmi Web Sitesi Neden Zorunluluktur?</h3>
+            <p>Müzik ve sahne sanatları dünyasında sosyal medya hesapları yalnızca anlık etkileşim sağlar; ancak yapımcılar, festival organizatörleri ve basın mensupları profesyonel iş birlikleri için her zaman resmi bir web adresi arar.</p>
+            <p>Yüksek çözünürlüklü basın fotoğraflarının, güncel biyografinin, diskografi bağlantılarının ve doğrudan menajerlik iletişim formlarının tek bir çatı altında toplanması, sanatçının marka değerini ve kurumsal güvenilirliğini doğrudan yükseltir.</p>
+          </div>
+          <div class="article-footer">
+            <span>Yazar: Mahmut Gazi Avcı</span>
+            <button class="article-read-btn" type="button" data-modal="article1Modal">Tamamını Oku ↗</button>
+          </div>
         </article>
-        <article class="guide-card">
-          <h3>Hız, Mobil Deneyim ve Teknik SEO Standartları</h3>
-          <p>Ziyaretçilerin büyük çoğunluğu web sitelerine mobil cihazlardan erişir. Saniyeler içinde açılan, gereksiz kod yükünden arındırılmış ve okunabilirliği yüksek arayüzler ziyaretçinin sitede kalma süresini doğrudan artırır.</p>
-          <p>Semantik HTML5 yapısı, doğru başlık hiyerarşisi ve yapılandırılmış şema verileri sayesinde Google sitenizi daha net anlar ve arama sonuçlarında marka kimliğinizi doğru şekilde öne çıkarır.</p>
+
+        <article class="article-card">
+          <div>
+            <div class="article-meta"><span>TEKNİK SEO & HIZ</span><span>•</span><span>5 DK OKUMA</span></div>
+            <h3>Google Arama Sonuçlarında Marka Otoritesi ve Core Web Vitals Etkisi</h3>
+            <p>Modern bir web sitesinin yalnızca estetik görünmesi yeterli değildir; Google botlarının siteyi doğru anlaması ve ziyaretçilerin saniyeler içinde içeriğe ulaşması gerekir. Gereksiz eklentilerden arındırılmış temiz kod yapısı, sayfa açılış hızını milisaniyeler seviyesine indirir.</p>
+            <p>Semantik HTML5 etiketleri, doğru yapılandırılmış JSON-LD şema verileri ve mobil öncelikli duyarlı (responsive) tasarım ilkeleri, sitenizin organik arama sonuçlarında kalıcı olarak üst sıralarda yer almasını sağlar.</p>
+          </div>
+          <div class="article-footer">
+            <span>Yazar: Mahmut Gazi Avcı</span>
+            <button class="article-read-btn" type="button" data-modal="article2Modal">Tamamını Oku ↗</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div>
+            <div class="article-meta"><span>KULLANICI DENEYİMİ</span><span>•</span><span>4 DK OKUMA</span></div>
+            <h3>Hazır Şablonlar ile Özel Tasarım Web Siteleri Arasındaki Kritik Farklar</h3>
+            <p>Hazır tema ve sürükle-bırak sistemleri başlangıçta pratik görünse de ağır veritabanı sorguları, birbirinin kopyası arayüzler ve güvenlik açıkları nedeniyle orta vadede markaya zarar verir.</p>
+            <p>Özel olarak kodlanan bir web sitesi ise tamamen markanızın renk paletine, tipografisine ve hedef kitlesinin alışkanlıklarına göre şekillenir; sıfır gereksiz kod yüküyle maksimum performans ve tam kaynak kod mülkiyeti sunar.</p>
+          </div>
+          <div class="article-footer">
+            <span>Yazar: Mahmut Gazi Avcı</span>
+            <button class="article-read-btn" type="button" data-modal="article3Modal">Tamamını Oku ↗</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div>
+            <div class="article-meta"><span>DÖNÜŞÜM & İLETİŞİM</span><span>•</span><span>3 DK OKUMA</span></div>
+            <h3>Kurumsal Web Sitelerinde Ziyaretçiyi Müşteriye Dönüştüren Tasarım İlkeleri</h3>
+            <p>Bir ziyaretçi web sitenize girdiğinde ilk 5 saniye içinde ne iş yaptığınızı, hangi çözümleri sunduğunuzu ve size nasıl ulaşabileceğini net olarak görmelidir. Karmaşık menüler ve belirsiz ifadeler ziyaretçinin siteden hemen ayrılmasına yol açar.</p>
+            <p>Net değer önerisi, şeffaf hizmet kapsamı, güçlü referans projeler ve tek tıkla erişilebilen doğrudan iletişim kanalları, web sitenizi 7/24 çalışan verimli bir iş geliştirme merkezine dönüştürür.</p>
+          </div>
+          <div class="article-footer">
+            <span>Yazar: Mahmut Gazi Avcı</span>
+            <button class="article-read-btn" type="button" data-modal="article4Modal">Tamamını Oku ↗</button>
+          </div>
         </article>
       </div>
     </div>
@@ -561,6 +612,63 @@
   </div>
 </footer>
 
+<!-- Tam Makale Pencereleri -->
+<dialog id="article1Modal" aria-labelledby="article1Title">
+  <div class="modal-head">
+    <h3 id="article1Title">Sanatçılar ve Menajerler İçin Resmi Web Sitesi Neden Zorunluluktur?</h3>
+    <button class="modal-close" type="button" aria-label="Kapat">✕</button>
+  </div>
+  <div class="modal-copy">
+    <p>Dijital müzik platformları ve sosyal medya ağları sanatçıların dinleyicilere ulaşmasında büyük rol oynasa da profesyonel iş birliklerinde tek başına yeterli değildir. Organizatörler, marka yöneticileri ve basın mensupları sanatçıyla ilgili doğrulanmış bilgilere ulaşmak için resmi bir web adresine ihtiyaç duyar.</p>
+    <h4>Basın Kiti (EPK) ve Medya Erişimi</h4>
+    <p>Röportaj, konser afişi veya haber hazırlayan editörlerin yüksek çözünürlüklü portre fotoğraflarına, güncel biyografiye ve logolara tek tıkla ulaşabilmesi profesyonel algıyı güçlendirir. Sosyal medya üzerinden sıkıştırılmış görseller göndermek yerine düzenli bir basın kiti alanı sunmak zaman kazandırır.</p>
+    <h4>Doğrudan Booking ve Menajerlik İletişimi</h4>
+    <p>Sosyal medya mesaj kutularında kaybolan iş teklifleri yerine doğrudan menajerlik ekibine yönlenen yapılandırılmış iletişim formları, konser ve sponsorluk görüşmelerinin çok daha hızlı ve kurumsal zeminde ilerlemesini sağlar.</p>
+  </div>
+</dialog>
+
+<dialog id="article2Modal" aria-labelledby="article2Title">
+  <div class="modal-head">
+    <h3 id="article2Title">Google Arama Sonuçlarında Marka Otoritesi ve Core Web Vitals Etkisi</h3>
+    <button class="modal-close" type="button" aria-label="Kapat">✕</button>
+  </div>
+  <div class="modal-copy">
+    <p>Google arama algoritmaları, kullanıcıların bir web sayfasına tıkladıktan sonra yaşadığı deneyimi doğrudan sıralama kriteri olarak değerlendirir. Sayfanın yüklenme hızı (LCP), etkileşim tepki süresi (INP) ve görsel kararlılığı (CLS) teknik kalitenin temel göstergeleridir.</p>
+    <h4>Temiz Kod ve Hız Optimizasyonu</h4>
+    <p>Gereksiz harici kütüphanelerden arındırılmış, optimize edilmiş görseller ve modern CSS/HTML5 standartlarıyla kodlanan sayfalar hem mobil veri bağlantılarında bile anında açılır hem de sunucu maliyetlerini minimumda tutar.</p>
+    <h4>Yapılandırılmış Veri (Schema.org) Kullanımı</h4>
+    <p>Kişi, marka ve web sitesi kimliğini JSON-LD formatında arama motorlarına tanımlamak, adınız aratıldığında Google'ın doğru profil bilgilerini, sosyal medya hesaplarını ve marka logosunu eşleştirmesini sağlar.</p>
+  </div>
+</dialog>
+
+<dialog id="article3Modal" aria-labelledby="article3Title">
+  <div class="modal-head">
+    <h3 id="article3Title">Hazır Şablonlar ile Özel Tasarım Web Siteleri Arasındaki Kritik Farklar</h3>
+    <button class="modal-close" type="button" aria-label="Kapat">✕</button>
+  </div>
+  <div class="modal-copy">
+    <p>Hazır içerik yönetim sistemleri ve kalıp temalar, her sektöre hitap edebilmek için binlerce satır kullanılmayan kod barındırır. Bu durum hem sayfa performansını düşürür hem de sürekli eklenti güncelleme ve güvenlik bakımı gerektirir.</p>
+    <h4>Özgün Görsel Kimlik</h4>
+    <p>Markanızın hikayesine, hedef kitlesine ve estetik çizgisine göre sıfırdan tasarlanan bir arayüz, ziyaretçilere ilk saniyeden itibaren kalite ve güven hissi verir. Rakiplerinizle aynı şablonu kullanmak yerine kendi dijital imzanızı oluşturursunuz.</p>
+    <h4>Tam Kontrol ve Mülkiyet</h4>
+    <p>Özel geliştirilen projelerde tüm kaynak kodlar ve tasarım varlıkları doğrudan size teslim edilir; herhangi bir platform kısıtlamasına bağlı kalmadan sitenizi dilediğiniz sunucuda barındırabilirsiniz.</p>
+  </div>
+</dialog>
+
+<dialog id="article4Modal" aria-labelledby="article4Title">
+  <div class="modal-head">
+    <h3 id="article4Title">Kurumsal Web Sitelerinde Ziyaretçiyi Müşteriye Dönüştüren Tasarım İlkeleri</h3>
+    <button class="modal-close" type="button" aria-label="Kapat">✕</button>
+  </div>
+  <div class="modal-copy">
+    <p>Web tasarımında estetik kadar işlevsellik de belirleyicidir. Ziyaretçinin dikkatini dağıtan karmaşık animasyonlar yerine gözü doğru bilgiye yönlendiren tipografik hiyerarşi ve dengeli boşluk kullanımı okunabilirliği artırır.</p>
+    <h4>Şeffaf Süreç ve Güven Unsurları</h4>
+    <p>Hizmet kapsamının, çalışma adımlarının, referans projelerin ve sık sorulan soruların açıkça yer aldığı sayfalar, potansiyel müşterilerin zihnindeki soru işaretlerini daha ilk ziyarette giderir.</p>
+    <h4>Sürtünmesiz İletişim Deneyimi</h4>
+    <p>Uzun ve yorucu formlar yerine yalnızca gerekli bilgilerin istendiği, WhatsApp gibi hızlı iletişim kanallarıyla entegre çalışan başvuru alanları geri dönüş oranlarını önemli ölçüde yükseltir.</p>
+  </div>
+</dialog>
+
 <!-- AdSense Uyumlu Yasal Bilgilendirme Pencereleri -->
 <dialog id="privacyModal" aria-labelledby="privacyTitle">
   <div class="modal-head">
@@ -568,14 +676,16 @@
     <button class="modal-close" type="button" aria-label="Kapat">✕</button>
   </div>
   <div class="modal-copy">
-    <p><strong>Son Güncelleme:</strong> 2026 — <strong>Mahmut Gazi Avcı</strong> (mahmutgaziavci.com) olarak ziyaretçilerimizin gizliliğine önem veriyoruz.</p>
-    <h4>1. Toplanan Bilgiler</h4>
-    <p>Sitemizi ziyaret ettiğinizde tarayıcı türü, IP adresi, ziyaret süresi ve görüntülenen sayfalar gibi standart analitik veriler işlenebilir. İletişim formu aracılığıyla paylaştığınız ad, marka ve proje bilgileri yalnızca teklif ve iletişim süreçlerini yürütmek amacıyla kullanılır.</p>
-    <h4>2. Google AdSense ve Üçüncü Taraf Reklamlar</h4>
-    <p>Bu web sitesi reklam yayınlamak için Google AdSense hizmetini kullanmaktadır. Google, kullanıcıların bu siteye veya internetteki diğer sitelere yaptıkları önceki ziyaretlere dayalı olarak reklam sunmak için çerezleri (DART çerezi dahil) kullanır.</p>
-    <p>Kullanıcılar, <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline">Google Reklam Ayarları</a> sayfasını ziyaret ederek kişiselleştirilmiş reklamcılığı devre dışı bırakabilirler.</p>
-    <h4>3. İletişim</h4>
-    <p>Gizlilik politikamızla ilgili sorularınız için sayfadaki iletişim kanalları üzerinden doğrudan Mahmut Gazi Avcı ile iletişime geçebilirsiniz.</p>
+    <p><strong>Son Güncelleme:</strong> 2026 — <strong>Mahmut Gazi Avcı</strong> (mahmutgaziavci.com) olarak ziyaretçilerimizin gizliliğine ve kişisel verilerinin korunmasına önem veriyoruz.</p>
+    <h4>1. Toplanan Bilgiler ve Kullanım Amacı</h4>
+    <p>Sitemizi ziyaret ettiğinizde tarayıcı türü, işletim sistemi, IP adresi, ziyaret süresi ve görüntülenen sayfalar gibi anonim analitik veriler hizmet kalitesini artırmak amacıyla işlenebilir. Proje başvuru formu aracılığıyla paylaştığınız ad, marka ve proje detayları yalnızca size geri dönüş yapmak ve teklif sürecini yürütmek amacıyla kullanılır; üçüncü taraflarla paylaşılmaz veya satılmaz.</p>
+    <h4>2. Google AdSense ve Üçüncü Taraf Reklam Hizmetleri</h4>
+    <p>Bu web sitesi reklam yayınlamak için Google AdSense hizmetini kullanmaktadır. Google ve iş ortakları, kullanıcıların bu web sitesine veya internetteki diğer web sitelerine yaptıkları önceki ziyaretlere dayalı olarak ilgi alanlarına uygun reklamlar sunmak için çerezleri (DART çerezi dahil) kullanır.</p>
+    <p>Kullanıcılar, <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline">Google Reklam Ayarları</a> sayfasını ziyaret ederek kişiselleştirilmiş reklamcılığı diledikleri zaman devre dışı bırakabilirler. Ayrıca <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline">www.aboutads.info</a> adresinden üçüncü taraf tedarikçilerin çerez kullanımını yönetebilirsiniz.</p>
+    <h4>3. Harici Bağlantılar</h4>
+    <p>Sitemizde referans projeler veya sosyal medya hesaplarına yönlendiren harici bağlantılar bulunabilir. Bu sitelerin gizlilik uygulamalarından ilgili site sahipleri sorumludur.</p>
+    <h4>4. İletişim</h4>
+    <p>Gizlilik politikamız ve verilerinizle ilgili her türlü talebiniz için sitemizdeki iletişim kanalları üzerinden doğrudan Mahmut Gazi Avcı ile iletişime geçebilirsiniz.</p>
   </div>
 </dialog>
 
@@ -585,12 +695,17 @@
     <button class="modal-close" type="button" aria-label="Kapat">✕</button>
   </div>
   <div class="modal-copy">
-    <p>Web sitemizde kullanıcı deneyimini iyileştirmek, site trafiğini analiz etmek ve Google AdSense aracılığıyla uygun reklamlar göstermek amacıyla çerezler kullanılmaktadır.</p>
+    <p>Web sitemizde kullanıcı deneyimini iyileştirmek, site performansını ölçmek ve Google AdSense aracılığıyla uygun reklamlar göstermek amacıyla çerezler kullanılmaktadır.</p>
+    <h4>Çerez Nedir?</h4>
+    <p>Çerezler, bir web sitesini ziyaret ettiğinizde tarayıcınız aracılığıyla cihazınıza kaydedilen küçük metin dosyalarıdır. Sitenin tercihlerinizi hatırlamasına ve daha verimli çalışmasına yardımcı olur.</p>
     <h4>Kullanılan Çerez Türleri</h4>
-    <p><strong>Zorunlu Çerezler:</strong> Sitenin temel güvenlik ve gezinme işlevlerinin doğru çalışması için gereklidir.</p>
-    <p><strong>Reklam ve Analiz Çerezleri:</strong> Google ve iş ortakları tarafından reklam performansını ölçmek ve ilgi alanlarınıza uygun içerik sunmak amacıyla tarayıcınıza yerleştirilebilir.</p>
-    <h4>Çerez Kontrolü</h4>
-    <p>Tarayıcınızın ayarlar menüsünden çerezleri dilediğiniz zaman engelleyebilir veya silebilirsiniz.</p>
+    <ul>
+      <li><strong>Zorunlu Teknik Çerezler:</strong> Sitenin temel gezinme ve güvenlik işlevlerinin doğru çalışması için gereklidir.</li>
+      <li><strong>Performans ve Analiz Çerezleri:</strong> Ziyaretçilerin siteyi nasıl kullandığını anonim olarak analiz ederek içerik ve hız iyileştirmeleri yapmamızı sağlar.</li>
+      <li><strong>Reklam Çerezleri (Google AdSense):</strong> Google tarafından reklam gösterim sıklığını ayarlamak, reklam performansını ölçmek ve ilgi alanlarınıza yönelik reklamlar sunmak amacıyla kullanılır.</li>
+    </ul>
+    <h4>Çerezleri Yönetme ve Silme</h4>
+    <p>Tarayıcınızın gizlilik veya güvenlik ayarları menüsünden çerezleri engelleyebilir, mevcut çerezleri silebilir veya çerez gönderildiğinde uyarı alacak şekilde tarayıcınızı yapılandırabilirsiniz.</p>
   </div>
 </dialog>
 
@@ -600,11 +715,13 @@
     <button class="modal-close" type="button" aria-label="Kapat">✕</button>
   </div>
   <div class="modal-copy">
-    <p>Mahmut Gazi Avcı resmi web sitesini ziyaret ederek aşağıdaki şartları kabul etmiş sayılırsınız:</p>
-    <h4>Fikri Mülkiyet Hakları</h4>
-    <p>Bu sitede yer alan tüm özgün metinler, tasarım düzenleri, portre görselleri ve marka unsurları Mahmut Gazi Avcı’ya aittir. İzinsiz kopyalanamaz veya ticari amaçla çoğaltılamaz.</p>
-    <h4>Hizmet ve Fiyatlandırma Bilgilendirmesi</h4>
-    <p>Sitede yer alan hizmet paketleri ve proje bedelleri bilgilendirme amaçlıdır. Nihai iş kapsamı, teslim süresi ve ücretlendirme karşılıklı onay sonrasında belirlenir.</p>
+    <p>Mahmut Gazi Avcı resmi web sitesini (mahmutgaziavci.com) ziyaret ederek ve kullanarak aşağıdaki şartları kabul etmiş sayılırsınız:</p>
+    <h4>1. Fikri Mülkiyet Hakları</h4>
+    <p>Bu web sitesinde yer alan tüm özgün makaleler, rehber içerikler, tasarım düzenleri, yazılım kodları, portre fotoğrafları ve marka unsurları Mahmut Gazi Avcı’ya aittir. Yazılı izin alınmaksızın kopyalanamaz, çoğaltılamaz veya ticari amaçla kullanılamaz.</p>
+    <h4>2. Hizmet Kapsamı ve Bilgilendirme</h4>
+    <p>Sitede yer alan hizmet paketleri ve başlangıç bedelleri bilgilendirme amaçlıdır. Her projenin nihai kapsamı, teslim takvimi ve ücretlendirmesi karşılıklı görüşme ve onay sonrasında netleştirilir.</p>
+    <h4>3. Sorumluluk Sınırı</h4>
+    <p>Sitedeki rehber ve bilgi merkezi içerikleri genel bilgilendirme amacıyla hazırlanmıştır. Teknik standartlar ve üçüncü taraf platform kuralları zaman içinde güncellenebilir.</p>
   </div>
 </dialog>
 
@@ -658,7 +775,7 @@
       observedSections.forEach(section => sectionObserver.observe(section));
     }
 
-    // Yasal bilgi pencereleri (AdSense uyumluluğu)
+    // Makale ve yasal bilgi pencereleri
     document.querySelectorAll("[data-modal]").forEach(btn => {
       btn.addEventListener("click", () => {
         const modal = document.getElementById(btn.dataset.modal);
