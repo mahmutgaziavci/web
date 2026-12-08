@@ -79,7 +79,7 @@
     img{display:block;max-width:100%}
     button,input,select,textarea{font:inherit}
     .container{width:min(100% - 48px,var(--wrap));margin-inline:auto}
-    .site-header{position:fixed;inset:0 0 auto;z-index:1000;background:rgba(16,18,22,.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line);box-shadow:0 8px 30px rgba(0,0,0,.12)}
+    .site-header{position:fixed;inset:0 0 auto;z-index:1100;background:rgba(16,18,22,.92);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line);box-shadow:0 8px 30px rgba(0,0,0,.12)}
     .nav-wrap{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
     .brand{display:flex;align-items:center;gap:12px;font-size:1rem;font-weight:700;letter-spacing:-.03em;white-space:nowrap}
     .brand-avatar{width:42px;height:42px;flex:0 0 auto;object-fit:cover;object-position:center 28%;border:0;border-radius:8px;background:transparent}
@@ -95,8 +95,8 @@
     .btn-primary:hover{background:#e5c45b}
     .btn-outline{border-color:rgba(255,255,255,.23);color:var(--text);background:transparent}
     .btn-outline:hover{border-color:var(--gold);background:rgba(212,175,55,.08)}
-    .hamburger{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:var(--surface);color:var(--text);cursor:pointer;display:none;align-items:center;justify-content:center;flex-direction:column;gap:5px}
-    .hamburger span{width:18px;height:2px;background:currentColor;border-radius:2px;transition:.2s}
+    .hamburger{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:var(--surface);color:var(--text);cursor:pointer;display:none;align-items:center;justify-content:center;flex-direction:column;gap:5px;position:relative;z-index:1102}
+    .hamburger span{width:18px;height:2px;background:currentColor;border-radius:2px;transition:.2s;pointer-events:none}
     .mobile-drawer{display:none}
     main{padding-top:78px}
     .hero{padding:92px 0 88px;min-height:650px;display:flex;align-items:center}
@@ -210,15 +210,18 @@
     .modal-copy p{margin-bottom:10px}
     ::selection{background:rgba(212,175,55,.28);color:var(--text)}
     a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-    .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:900;width:58px;height:58px;display:grid;place-items:center;border-radius:50%;background:#20c76a;color:#fff;box-shadow:0 12px 30px rgba(0,0,0,.35);transition:transform .2s,box-shadow .2s}
-    .whatsapp-float:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 16px 36px rgba(32,199,106,.25)}
-    .whatsapp-float svg{width:29px;height:29px}
+
+    /* Sabit WhatsApp Butonu */
+    .whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:1050;width:58px;height:58px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#20c76a;color:#ffffff;box-shadow:0 12px 30px rgba(0,0,0,.38);transition:transform .2s,box-shadow .2s}
+    .whatsapp-float:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 16px 36px rgba(32,199,106,.30)}
+    .whatsapp-float svg{width:29px;height:29px;display:block;fill:#ffffff}
+
     @media(max-width:1050px){.nav-links{gap:13px}.nav-links a{font-size:.76rem}.hero-grid{gap:35px}.cards-4{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:820px){
       .container{width:min(100% - 36px,var(--wrap))}
       .nav-wrap{height:70px}.nav-links,.desktop-cta{display:none}.hamburger{display:flex}
       main{padding-top:70px}
-      .mobile-drawer{position:fixed;display:flex;visibility:hidden;opacity:0;pointer-events:none;inset:70px 0 auto;z-index:990;padding:18px 22px 24px;background:rgba(23,26,33,.98);border-bottom:1px solid var(--line);box-shadow:0 24px 50px rgba(0,0,0,.5);flex-direction:column;gap:3px;transform:translateY(-8px);transition:.2s}
+      .mobile-drawer{position:fixed;display:flex;visibility:hidden;opacity:0;pointer-events:none;inset:70px 0 auto;z-index:1090;padding:18px 22px 24px;background:rgba(23,26,33,.98);border-bottom:1px solid var(--line);box-shadow:0 24px 50px rgba(0,0,0,.5);flex-direction:column;gap:3px;transform:translateY(-8px);transition:.2s}
       .mobile-drawer.open{visibility:visible;opacity:1;pointer-events:auto;transform:translateY(0)}
       .mobile-drawer a{padding:12px 5px;border-bottom:1px solid var(--line);font-size:.92rem;font-weight:600}
       .mobile-drawer .btn{margin-top:12px;border:0}
@@ -280,7 +283,11 @@
     </nav>
     <div class="nav-actions">
       <a class="btn btn-primary desktop-cta" href="#iletisim">Projenizi Başlatın ↗</a>
-      <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button>
+      <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </div>
   </div>
 </header>
@@ -528,5 +535,183 @@
   </section>
 </main>
 
+<!-- Sabit WhatsApp Butonu -->
 <a class="whatsapp-float" href="https://wa.me/905510895485?text=Merhaba%20Mahmut%20Bey%2C%20web%20sitesi%20projeniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp üzerinden iletişime geç">
-  <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.37L3.3 28.8l6.58-1.73A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.96 0-3.88-.52-5.56-1.52l-.4-.24-3.9 1.02 1.04-3.8-.26-.4a10.38 10.38 0 1 1 9.08 4.94Zm5.7-7.78c-.31-.16-1.84-.91-2.12-1.02-.29-.1-.5-.16-.71.16-.21.31-.81 1.02-.99 1.23-.18.21-.36.24-.67.08-.31-.16-1.31-.48-2.5-1.53-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.36.47-.54.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.7-.97-2.33-.25-.61-.51-.52-.71-.53h-.6c-.21 0-.55.08-.84.39-.29.31-1.1
+  <svg width="28" height="28" viewBox="0 0 32 32" fill="#ffffff" aria-hidden="true" focusable="false">
+    <path d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.37L3.3 28.8l6.58-1.73A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.96 0-3.88-.52-5.56-1.52l-.4-.24-3.9 1.02 1.04-3.8-.26-.4a10.38 10.38 0 1 1 9.08 4.94Zm5.7-7.78c-.31-.16-1.84-.91-2.12-1.02-.29-.1-.5-.16-.71.16-.21.31-.81 1.02-.99 1.23-.18.21-.36.24-.67.08-.31-.16-1.31-.48-2.5-1.53-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.36.47-.54.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.7-.97-2.33-.25-.61-.51-.52-.71-.53h-.6c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.61s1.13 3.03 1.29 3.24c.16.21 2.22 3.39 5.37 4.75.75.32 1.34.52 1.8.66.76.24 1.45.2 2 .12.61-.09 1.84-.75 2.1-1.49.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37Z"/>
+  </svg>
+</a>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <a class="brand" href="#anasayfa"><img class="brand-avatar" src="favicon.jpg" alt="Mahmut Gazi Avcı"><span>Mahmut Gazi Avcı</span></a>
+      <div class="footer-links">
+        <button type="button" data-modal="privacyModal">Gizlilik Politikası</button>
+        <button type="button" data-modal="cookieModal">Çerez Politikası</button>
+        <button type="button" data-modal="termsModal">Kullanım Şartları</button>
+        <a href="https://www.instagram.com/mahmutgaziavci34" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="#iletisim">İletişim</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Mahmut Gazi Avcı. Tüm hakları saklıdır.</span>
+      <span>Özel Web Tasarımı & Dijital Kimlik</span>
+    </div>
+  </div>
+</footer>
+
+<!-- AdSense Uyumlu Yasal Bilgilendirme Pencereleri -->
+<dialog id="privacyModal" aria-labelledby="privacyTitle">
+  <div class="modal-head">
+    <h3 id="privacyTitle">Gizlilik Politikası</h3>
+    <button class="modal-close" type="button" aria-label="Kapat">✕</button>
+  </div>
+  <div class="modal-copy">
+    <p><strong>Son Güncelleme:</strong> 2026 — <strong>Mahmut Gazi Avcı</strong> (mahmutgaziavci.com) olarak ziyaretçilerimizin gizliliğine önem veriyoruz.</p>
+    <h4>1. Toplanan Bilgiler</h4>
+    <p>Sitemizi ziyaret ettiğinizde tarayıcı türü, IP adresi, ziyaret süresi ve görüntülenen sayfalar gibi standart analitik veriler işlenebilir. İletişim formu aracılığıyla paylaştığınız ad, marka ve proje bilgileri yalnızca teklif ve iletişim süreçlerini yürütmek amacıyla kullanılır.</p>
+    <h4>2. Google AdSense ve Üçüncü Taraf Reklamlar</h4>
+    <p>Bu web sitesi reklam yayınlamak için Google AdSense hizmetini kullanmaktadır. Google, kullanıcıların bu siteye veya internetteki diğer sitelere yaptıkları önceki ziyaretlere dayalı olarak reklam sunmak için çerezleri (DART çerezi dahil) kullanır.</p>
+    <p>Kullanıcılar, <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline">Google Reklam Ayarları</a> sayfasını ziyaret ederek kişiselleştirilmiş reklamcılığı devre dışı bırakabilirler.</p>
+    <h4>3. İletişim</h4>
+    <p>Gizlilik politikamızla ilgili sorularınız için sayfadaki iletişim kanalları üzerinden doğrudan Mahmut Gazi Avcı ile iletişime geçebilirsiniz.</p>
+  </div>
+</dialog>
+
+<dialog id="cookieModal" aria-labelledby="cookieTitle">
+  <div class="modal-head">
+    <h3 id="cookieTitle">Çerez (Cookie) Politikası</h3>
+    <button class="modal-close" type="button" aria-label="Kapat">✕</button>
+  </div>
+  <div class="modal-copy">
+    <p>Web sitemizde kullanıcı deneyimini iyileştirmek, site trafiğini analiz etmek ve Google AdSense aracılığıyla uygun reklamlar göstermek amacıyla çerezler kullanılmaktadır.</p>
+    <h4>Kullanılan Çerez Türleri</h4>
+    <p><strong>Zorunlu Çerezler:</strong> Sitenin temel güvenlik ve gezinme işlevlerinin doğru çalışması için gereklidir.</p>
+    <p><strong>Reklam ve Analiz Çerezleri:</strong> Google ve iş ortakları tarafından reklam performansını ölçmek ve ilgi alanlarınıza uygun içerik sunmak amacıyla tarayıcınıza yerleştirilebilir.</p>
+    <h4>Çerez Kontrolü</h4>
+    <p>Tarayıcınızın ayarlar menüsünden çerezleri dilediğiniz zaman engelleyebilir veya silebilirsiniz.</p>
+  </div>
+</dialog>
+
+<dialog id="termsModal" aria-labelledby="termsTitle">
+  <div class="modal-head">
+    <h3 id="termsTitle">Kullanım Şartları</h3>
+    <button class="modal-close" type="button" aria-label="Kapat">✕</button>
+  </div>
+  <div class="modal-copy">
+    <p>Mahmut Gazi Avcı resmi web sitesini ziyaret ederek aşağıdaki şartları kabul etmiş sayılırsınız:</p>
+    <h4>Fikri Mülkiyet Hakları</h4>
+    <p>Bu sitede yer alan tüm özgün metinler, tasarım düzenleri, portre görselleri ve marka unsurları Mahmut Gazi Avcı’ya aittir. İzinsiz kopyalanamaz veya ticari amaçla çoğaltılamaz.</p>
+    <h4>Hizmet ve Fiyatlandırma Bilgilendirmesi</h4>
+    <p>Sitede yer alan hizmet paketleri ve proje bedelleri bilgilendirme amaçlıdır. Nihai iş kapsamı, teslim süresi ve ücretlendirme karşılıklı onay sonrasında belirlenir.</p>
+  </div>
+</dialog>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const WHATSAPP_NUMBER = "905510895485";
+    const menuButton = document.getElementById("hamburgerBtn");
+    const mobileMenu = document.getElementById("mobileDrawer");
+
+    function closeMenu(){
+      if(!mobileMenu || !menuButton) return;
+      mobileMenu.classList.remove("open");
+      menuButton.setAttribute("aria-expanded","false");
+      document.body.classList.remove("menu-open");
+    }
+
+    if(menuButton && mobileMenu){
+      menuButton.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const open = mobileMenu.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", String(open));
+        document.body.classList.toggle("menu-open", open);
+      });
+
+      mobileMenu.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+      document.addEventListener("keydown", e => { if(e.key === "Escape") closeMenu(); });
+      document.addEventListener("click", e => {
+        if(!mobileMenu.contains(e.target) && !menuButton.contains(e.target)) closeMenu();
+      });
+    }
+
+    const yearEl = document.getElementById("year");
+    if(yearEl) yearEl.textContent = new Date().getFullYear();
+
+    // Görünür bölümün menüde vurgulanması
+    const sectionLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+    const observedSections = [...document.querySelectorAll('main section[id], main .hero[id]')];
+    if("IntersectionObserver" in window){
+      const sectionObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            sectionLinks.forEach(link => {
+              const active = link.getAttribute("href") === "#" + entry.target.id;
+              link.classList.toggle("active", active);
+              if(active) link.setAttribute("aria-current", "location");
+              else link.removeAttribute("aria-current");
+            });
+          }
+        });
+      }, { rootMargin: "-30% 0px -60% 0px" });
+      observedSections.forEach(section => sectionObserver.observe(section));
+    }
+
+    // Yasal bilgi pencereleri (AdSense uyumluluğu)
+    document.querySelectorAll("[data-modal]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const modal = document.getElementById(btn.dataset.modal);
+        if(modal && typeof modal.showModal === "function") modal.showModal();
+      });
+    });
+
+    document.querySelectorAll("dialog").forEach(dialog => {
+      dialog.querySelector(".modal-close")?.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", e => { if(e.target === dialog) dialog.close(); });
+    });
+
+    // Proje talep formu
+    const form = document.getElementById("projectBriefForm");
+    function buildBrief(){
+      const name = document.getElementById("clientName").value.trim();
+      const details = document.getElementById("projectDetails").value.trim();
+      if(!name || !details){
+        alert("Lütfen adınızı ve proje detaylarını doldurun.");
+        return null;
+      }
+      return `Merhaba Mahmut Bey,\n\nWeb sitesi projem için bilgi almak istiyorum:\n• Ad / Marka: ${name}\n• Kategori: ${document.getElementById("clientType").value}\n• Paket: ${document.getElementById("clientPackage").value}\n• Alan adı: ${document.getElementById("domainStatus").value}\n• Proje detayları: ${details}`;
+    }
+
+    if(form){
+      form.addEventListener("submit", e => {
+        e.preventDefault();
+        const message = buildBrief();
+        if(!message) return;
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+      });
+    }
+
+    const copyBtn = document.getElementById("copyBriefBtn");
+    if(copyBtn){
+      copyBtn.addEventListener("click", async () => {
+        const message = buildBrief();
+        if(!message) return;
+        try{
+          if(!navigator.clipboard) throw new Error("Clipboard unavailable");
+          await navigator.clipboard.writeText(message);
+          alert("Talep metni kopyalandı.");
+        }catch{
+          alert(message);
+        }
+      });
+    }
+
+    document.querySelectorAll("[data-package]").forEach(link => link.addEventListener("click", () => {
+      const pkgSelect = document.getElementById("clientPackage");
+      if(pkgSelect) pkgSelect.value = link.dataset.package;
+    }));
+  });
+</script>
+</body>
+</html>
